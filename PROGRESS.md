@@ -1,233 +1,134 @@
-# ReadyForHiring — Project Progress
+# PROGRESS.md — ReadyForHiring
 
-Last updated: 7 November 2026
+> Keep this file in the repo root. Update it at the end of every work session.
+> At the start of a new chat, paste the "Current status" section and the phase you are working on.
 
-## 1. Current Status
+---
 
-**Project:** ReadyForHiring  
-**Project type:** AI-powered international career development platform  
-**Current phase:** Phase 7 — Live Camera and Voice Interview  
-**Current milestone:** Voice interview production integration and verification  
-**Development status:** Core voice feature implemented, committed, pushed to GitHub, deployed, and successfully tested in production.
+## Current status
 
-### Completed recently
+- **Date last updated:** 2026-12-09
+- **Current phase:** UI polish / Phase 11 — Polish and demo
+- **Last thing finished:** Updated `frontend/src/App.css` with separate dark and light colour palettes. Dashboard and Career Discovery were visually checked in both themes. `npm run build` completed successfully.
+- **Next step:** Smoke-test the remaining pages in both themes, then run the required lint check and commit the verified changes.
+- **Blocked by:** Changes have not yet been confirmed as committed to GitHub.
 
-- Full-screen AI Interview Studio.
-- Job role selection.
-- Six-question AI-generated interview.
-- Text answer submission.
-- AI-generated performance feedback.
-- Interview score, strengths and improvements displayed.
-- Interview data and feedback saved in Neon PostgreSQL.
-- Camera preview integration.
-- Browser microphone recording.
-- Browser speech synthesis for AI questions.
-- Groq Whisper speech-to-text integration.
-- Audio transcription endpoint deployed to Render.
-- Voice interview tested locally.
-- Live transcription endpoint tested successfully.
-- Live Vercel voice interview tested successfully.
-- Fixed production Groq model configuration.
-- Replaced exposed Groq API key.
-- Added backend transcription error logging.
+---
 
-## 2. Technology Stack
+## Phase checklist
 
-| Component | Technology |
-|---|---|
-| Frontend | React, Vite, Tailwind CSS |
-| Backend | Python 3.12, FastAPI |
-| AI | Groq |
-| Speech-to-text | Groq Whisper |
-| Database | Neon PostgreSQL |
-| Backend hosting | Render |
-| Frontend hosting | Vercel |
-| Version control | GitHub |
+Tick a box only when the step **works** and is **committed**.
 
-## 3. Development Phase Checklist
+### Phase 0 — Setup
+- [ ] Install VS Code, Git, Node 20+, and `uv`
+- [ ] Create GitHub repo `readyforhiring`
+- [ ] Create folders `backend` and `frontend`
+- [ ] Pin Python 3.12 with `uv` and create `backend/pyproject.toml`
+- [ ] Add `.gitignore` (includes `.env`, `.venv`, `node_modules`)
+- [ ] First commit pushed to GitHub
 
-### Phase 1 — Backend Foundation
-- [x] Project structure
-- [x] FastAPI application
-- [x] Health endpoint
-- [x] Local backend testing
-- [x] Render deployment
+### Phase 1 — Backend skeleton + early deploy
+- [ ] FastAPI app with `GET /health`
+- [ ] Run locally and open `/docs`
+- [ ] Add `ruff` and run `uv run ruff check --fix`
+- [ ] Deploy backend to Render (free)
+- [ ] `/health` works on the Render link
 
-### Phase 2 — AI Integration
-- [x] Groq API integration
-- [x] Environment-based model configuration
-- [x] Rate-limit retry handling
-- [x] AI response validation
+### Phase 2 — Groq connection
+- [ ] Get free Groq API key and save it in `backend/.env`
+- [ ] `config.py` reads environment variables
+- [ ] `groq_client.py` makes one test chat call
+- [ ] Retry on rate-limit error
 
 ### Phase 3 — Database
-- [x] Neon PostgreSQL connection
-- [x] SQLAlchemy models
-- [x] Database table creation
-- [x] Database CRUD testing
+- [ ] Create Neon project and copy `DATABASE_URL`
+- [ ] `db.py` and `models.py` created
+- [ ] Tables created on startup
+- [ ] One test row saved and read back
 
 ### Phase 4 — Career Discovery
-- [x] Career recommendation service
-- [x] AI-generated career recommendations
-- [x] Skill matching and skill gaps
-- [x] Save results in Neon
-- [x] Frontend integration
-- [x] Production verification
+- [ ] `careers.json` with starter careers and skills
+- [ ] Career prompt returns valid JSON
+- [ ] `POST /api/career/discover` works in `/docs`
+- [ ] Result saved to database
 
-### Phase 5 — Frontend Foundation
-- [x] React and Vite setup
-- [x] Tailwind CSS
-- [x] Dashboard layout
-- [x] Sidebar navigation
-- [x] Theme settings
-- [x] Career Discovery interface
-- [x] Vercel deployment
+### Phase 5 — Frontend skeleton + deploy
+- [ ] React + Vite + Tailwind project created
+- [ ] Home page and Career Discovery page
+- [ ] `lib/api.js` calls the backend
+- [ ] CORS works between frontend and backend
+- [ ] Deploy frontend to Vercel
 
-### Phase 6 — AI Text Interview
-- [x] Interview question prompt
-- [x] Interview question service
-- [x] Interview API endpoints
-- [x] Six-question interview flow
-- [x] Interview answer storage
-- [x] AI feedback generation
-- [x] Feedback storage in Neon
-- [x] Full-screen interview interface
-- [x] Frontend API integration
-- [x] Real end-to-end interview test
-- [x] Feedback screen
-- [x] Backend tests — 21 passed at Phase 6 completion
-- [x] Ruff checks passed
-- [x] Frontend production build passed
-- [x] Final Git review
-- [x] Commit and push to GitHub
+### Phase 6 — Text interview + feedback (STAR FEATURE)
+- [ ] Interviewer prompt
+- [ ] `POST /api/interview/start`
+- [ ] `POST /api/interview/{id}/answer` (follow-up questions)
+- [ ] Evaluator prompt returns valid JSON scores
+- [ ] `POST /api/interview/{id}/finish`
+- [ ] Interview page in the frontend (text only)
 
-**Phase 6 status:** Complete.
+### Phase 7 — Voice + avatar
+- [ ] Mic recording in the browser
+- [ ] `POST /api/speech/transcribe` with Groq Whisper
+- [ ] Browser speaks questions with `speechSynthesis`
+- [ ] Filler word count and words per minute
+- [ ] Simple 2D animated avatar
 
-**Commit:** `2d1a88f` — Build AI text interview experience.
+### Phase 8 — Dashboard
+- [ ] `GET /api/dashboard/{user_id}`
+- [ ] Score history chart
+- [ ] Latest feedback card
 
-### Phase 7 — Live Camera and Voice Interview
+### Phase 9 — Resume + skill gap
+- [ ] PDF text extraction with `pypdf`
+- [ ] Resume analysis prompt
+- [ ] Skill gap list and simple learning plan
+- [ ] Resume page in the frontend
 
-**Camera interview**
-- [x] Camera preview integration
-- [x] Camera interview layout
-- [x] Camera preview tested locally
-- [x] Typed camera interview tested
-- [x] Filler-word count
-- [ ] Words-per-minute calculation
-- [ ] Confirm and finish the simple 2D animated avatar requirement
+### Phase 10 — Chatbot + Money Planner
+- [ ] `POST /api/chat`
+- [ ] Salary ranges in `careers.json` (mark as sample estimates)
+- [ ] `POST /api/finance/plan` (savings math in plain code)
+- [ ] Money page in the frontend
 
-**Voice interview**
-- [x] Browser microphone recording
-- [x] Browser speaks AI questions using speechSynthesis
-- [x] Audio upload integration
-- [x] POST `/api/interview/transcribe`
-- [x] Groq Whisper transcription
-- [x] Transcription response validation
-- [x] Transcript review and editing
-- [x] Submit transcribed answers to interview API
-- [x] Six-question voice interview tested locally
-- [x] Voice interview feedback generation tested
-- [x] Live Render transcription endpoint verified — HTTP 200
-- [x] Live Vercel voice interview tested successfully
-- [x] Microphone cleanup and recording handling
-- [x] Backend transcription tests — 5 passed
-- [x] Full backend test suite — 26 passed
-- [x] Ruff checks passed
-- [x] Frontend production build passed
-- [x] Voice feature committed and pushed
-- [x] Diagnostic logging committed and pushed
-- [x] Render production deployment verified
+### Phase 11 — Polish and demo
+- [ ] Apply and commit the dual-theme visual redesign (dark: Jet Black / Royal Amethyst / Electric Cyan; light: Pearl White / Soft Lavender / Royal Amethyst). Dashboard and Career Discovery screenshots reviewed; frontend production build passes.
+- [ ] Friendly error messages and "waking up the server" message
+- [ ] README with setup steps and screenshots
+- [ ] Wake Render and Neon before the demo
+- [ ] Demo script and 2-minute demo video
+- [ ] Final check of all free-tier limits
 
-**Remaining Phase 7 work**
-- [ ] Filler-word count
-- [ ] Words-per-minute calculation
-- [ ] Confirm and finish the simple 2D animated avatar requirement
+---
 
-**Phase 7 status:** Core camera and voice functionality implemented. Voice transcription verified in production. Remaining analysis metrics and avatar work are pending.
+## Decisions log
 
-**Important Git commits:**
-- `7a21ac1` — Improve camera interview layout
-- `a7730dd` — Add voice interview transcription
-- `379687b` — Add transcription error logging
+| Date | Decision | Why |
+|---|---|---|
+| (start) | FastAPI + React (Vite) | Simple for beginners, clear to explain |
+| (start) | Groq for LLM and Whisper | Free tier, fast |
+| (start) | Neon Postgres, not SQLite | Render free disk is wiped on restart |
+| (start) | No login in version 1 | Keep scope small; random user id in browser |
+| (start) | Browser `speechSynthesis` for voice out | Free, no server work |
+| (start) | 2D avatar first, 3D only if time | Lower risk |
+| 2026-12-09 | Separate dark and light UI palettes | Dark: Jet Black / Royal Amethyst / Electric Cyan; light: Pearl White / Soft Lavender / Royal Amethyst. Keep the login page unchanged. |
 
-### Phase 8 — Resume Analysis
-- [ ] Resume upload
-- [ ] PDF text extraction
-- [ ] AI resume analysis
-- [ ] Skill gap detection
-- [ ] Resume improvement suggestions
-- [ ] Save resume reports
+---
 
-### Phase 9 — AI Career Assistant
-- [ ] AI career chat
-- [ ] Career-related questions
-- [ ] Context-aware recommendations
-- [ ] Chat history storage
+## Bugs and fixes
 
-### Phase 10 — Dashboard and Integration
-- [ ] Real career match statistics
-- [ ] Interview history
-- [ ] Interview scores
-- [ ] Resume analysis history
-- [ ] Career progress tracking
-- [ ] Connect all features
+| Date | Problem | Fix | Lesson |
+|---|---|---|---|
+| 2026-12-09 | `npm run dev` initially failed because it was run from the repository root, where there was no `package.json`. | Changed to `frontend` and started Vite there. | Run frontend commands from the frontend directory. |
+| 2026-12-09 | FastAPI did not start with `uvicorn main:app --reload` because `main.py` is inside `backend/app`. | Used `uvicorn app.main:app --reload` from the backend directory. | The Uvicorn import path must match the package structure. |
+| 2026-12-09 | Browser initially showed the light theme; the saved `rfh-theme` preference overrode the dark default. | Set `localStorage` key `rfh-theme` to `dark` for testing. | The stored theme preference takes precedence over the default. |
 
-### Phase 11 — Final Testing and Deployment
-- [ ] Complete backend testing
-- [ ] Complete frontend testing
-- [ ] Responsive mobile design
-- [ ] Production environment verification
-- [ ] Error handling review
-- [ ] Security review
-- [ ] Final Vercel deployment
-- [ ] Final Render deployment
-- [ ] Competition demo preparation
+---
 
-## 4. Product Decisions
+## Session log
 
-| Decision | Reason |
-|---|---|
-| Remove Money Planner | Not essential to the core career platform |
-| Text Interview first | Easier to implement and test reliably |
-| Camera and voice later | Adds complexity and requires separate testing |
-| International audience | Platform should support users beyond one country |
-| Free tools and services | Keep project costs at zero |
-| Prioritize AI Interview | It is the platform's star feature |
-
-## 5. Known Limitations
-
-- Filler-word analysis is not implemented.
-- Speaking-speed calculation is not implemented.
-- The simple 2D animated avatar requirement is not finalized.
-- Interview question diversity needs improvement.
-- Login and proper authentication are not implemented.
-- Dashboard statistics are currently placeholders.
-- Resume Analysis and AI Career Assistant are not implemented.
-- The current career catalog contains eight starter careers.
-- Camera production verification remains pending.
-
-## 6. Next Development Step
-
-**Immediate task:** Complete the remaining Phase 7 features.
-
-Recommended order:
-
-1. Implement filler-word counting.
-2. Implement words-per-minute calculation.
-3. Review and finalize the simple 2D animated avatar.
-4. Test the completed camera and voice interview flow.
-5. Update this tracker and close Phase 7.
-
-After Phase 7 is complete, begin Phase 8 — Resume Analysis.
-
-## 7. Development Notes
-
-- Never commit `.env` files or API keys.
-- Run backend tests before committing.
-- Run Ruff before committing.
-- Run frontend production build before committing.
-- Test actual API functionality, not only the UI.
-- Update this file after each completed milestone.
-- Follow `Architecture.md` for technical decisions.
-- Follow `Project-Instructions.md` for development workflow.
-- Work on one file at a time.
-- Wait for confirmation before moving to the next development step.
+### Session — 2026-12-09
+- Goal: Apply and test the ReadyForHiring dark and light visual themes.
+- Done: Updated `frontend/src/App.css`; verified dashboard and Career Discovery screenshots in dark and light themes; `npm run build` passed (995 ms).
+- Not done: Remaining pages have not been individually screenshot-verified in both themes; Git commit not yet confirmed.
+- Next: Smoke-test remaining pages in both themes, run `uv run ruff check --fix` from `backend` before committing, then commit the frontend styling and progress update.

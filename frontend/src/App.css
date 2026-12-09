@@ -1,0 +1,838 @@
+/* ReadyForHiring workspace — cohesive light and dark visual system */
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; }
+
+.rfh-app-shell {
+  --rfh-bg: #f3f6fc;
+  --rfh-surface: #ffffff;
+  --rfh-surface-soft: #f8faff;
+  --rfh-border: #e1e8f4;
+  --rfh-text: #17233d;
+  --rfh-muted: #687995;
+  --rfh-accent: #3567ed;
+  --rfh-accent-strong: #274fd2;
+  --rfh-shadow: 0 12px 34px rgba(27, 52, 96, .07);
+  color: var(--rfh-text);
+  background:
+    radial-gradient(ellipse at 78% 0%, rgba(93, 139, 255, .12), transparent 35%),
+    radial-gradient(ellipse at 0% 80%, rgba(151, 119, 255, .08), transparent 32%),
+    var(--rfh-bg) !important;
+  min-height: 100vh;
+}
+.rfh-app-shell[data-theme="dark"] {
+  --rfh-bg: #080808;
+  --rfh-surface: #1b1227;
+  --rfh-surface-soft: #241735;
+  --rfh-border: #44305e;
+  --rfh-text: #f7f3ff;
+  --rfh-muted: #b9accb;
+  --rfh-accent: #8b5ce0;
+  --rfh-accent-strong: #6c3fc5;
+  --rfh-cyan: #00e5ff;
+  --rfh-shadow: 0 16px 38px rgba(0, 0, 0, .38);
+  background:
+    radial-gradient(ellipse at 78% 0%, rgba(108, 63, 197, .22), transparent 36%),
+    radial-gradient(ellipse at 0% 85%, rgba(0, 229, 255, .055), transparent 34%),
+    var(--rfh-bg) !important;
+}
+.rfh-app-shell::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: .16;
+  background-image: linear-gradient(rgba(116, 139, 180, .12) 1px, transparent 1px), linear-gradient(90deg, rgba(116, 139, 180, .12) 1px, transparent 1px);
+  background-size: 42px 42px;
+  mask-image: linear-gradient(to bottom, #000, transparent 80%);
+}
+.rfh-app-shell > div { position: relative; z-index: 1; }
+.rfh-app-shell > aside {
+  width: 264px;
+  flex-shrink: 0;
+  background: color-mix(in srgb, var(--rfh-surface) 94%, transparent) !important;
+  border-color: var(--rfh-border) !important;
+  box-shadow: 12px 0 36px rgba(20, 40, 80, .035);
+  backdrop-filter: blur(18px);
+}
+.rfh-app-shell[data-theme="dark"] > aside { background: rgba(13, 22, 42, .96) !important; }
+.rfh-app-shell > aside > div:first-child {
+  min-height: 88px;
+  border-color: var(--rfh-border) !important;
+}
+.rfh-app-shell > aside > div:first-child > div:first-child {
+  border-radius: 14px !important;
+  background: linear-gradient(140deg, #3477ff, #6655e9) !important;
+  box-shadow: 0 8px 22px rgba(53, 103, 237, .24);
+}
+.rfh-app-shell > aside nav button,
+.rfh-app-shell > aside > div:last-child button {
+  min-height: 48px;
+  border: 1px solid transparent;
+  border-radius: 13px !important;
+  transition: background .2s ease, border-color .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+.rfh-app-shell > aside nav button:not(.bg-blue-600):hover,
+.rfh-app-shell > aside > div:last-child button:not(.bg-blue-600):hover {
+  background: var(--rfh-surface-soft) !important;
+  border-color: var(--rfh-border);
+  transform: translateX(2px);
+}
+.rfh-app-shell > aside nav button.bg-blue-600,
+.rfh-app-shell > aside > div:last-child button.bg-blue-600 {
+  background: linear-gradient(105deg, #3477f5, #594be4) !important;
+  box-shadow: 0 9px 22px rgba(53, 103, 237, .19);
+}
+.rfh-app-shell > div.flex.min-w-0.flex-1 > header {
+  min-height: 72px;
+  position: sticky;
+  top: 0;
+  z-index: 15;
+  background: color-mix(in srgb, var(--rfh-surface) 90%, transparent) !important;
+  border-color: var(--rfh-border) !important;
+  backdrop-filter: blur(18px);
+}
+.rfh-app-shell[data-theme="dark"] > div.flex.min-w-0.flex-1 > header { background: rgba(12, 20, 39, .90) !important; }
+.rfh-app-shell main { width: 100%; max-width: 1600px; margin-inline: auto; }
+.rfh-app-shell main h1,
+.rfh-app-shell main h2,
+.rfh-app-shell main h3 { letter-spacing: -.025em; }
+.rfh-app-shell main input,
+.rfh-app-shell main textarea,
+.rfh-app-shell main select {
+  border-color: var(--rfh-border) !important;
+  border-radius: 12px !important;
+  background: var(--rfh-surface) !important;
+  color: var(--rfh-text) !important;
+}
+.rfh-app-shell main input:focus,
+.rfh-app-shell main textarea:focus,
+.rfh-app-shell main select:focus {
+  outline: none;
+  border-color: var(--rfh-accent) !important;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--rfh-accent) 16%, transparent);
+}
+/* Correct Tailwind's light-blue selected interview tile in dark mode. */
+.rfh-app-shell[data-theme="dark"] main button.bg-blue-50 {
+  background: linear-gradient(135deg, #1c376b, #27356b) !important;
+  color: #f5f8ff !important;
+  border-color: #527fe8 !important;
+}
+.rfh-app-shell[data-theme="dark"] main button.bg-blue-50 * { color: inherit; }
+.rfh-app-shell[data-theme="light"] main button.bg-blue-50 {
+  background: linear-gradient(135deg, #eaf1ff, #f0edff) !important;
+  color: #1d3e86 !important;
+  border-color: #9bb8ff !important;
+}
+
+/* Dashboard redesign */
+.rfh-dashboard { max-width: 1480px; margin: 0 auto; }
+.rfh-dashboard-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(260px, .65fr);
+  align-items: center;
+  min-height: 290px;
+  overflow: hidden;
+  padding: clamp(26px, 4vw, 48px);
+  border: 1px solid color-mix(in srgb, var(--rfh-accent) 22%, var(--rfh-border));
+  border-radius: 26px;
+  background:
+    radial-gradient(ellipse at 85% 35%, rgba(101, 112, 255, .20), transparent 38%),
+    linear-gradient(115deg, color-mix(in srgb, var(--rfh-surface) 96%, #dbe8ff), var(--rfh-surface-soft));
+  box-shadow: var(--rfh-shadow);
+}
+.rfh-app-shell[data-theme="dark"] .rfh-dashboard-hero {
+  background:
+    radial-gradient(ellipse at 84% 35%, rgba(90, 92, 244, .25), transparent 38%),
+    linear-gradient(115deg, #111d37, #121a32 62%, #191b3c);
+}
+.rfh-dashboard-hero::after {
+  content: "";
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  right: 7%;
+  top: -210px;
+  border: 1px solid rgba(107, 143, 255, .18);
+  border-radius: 50%;
+  box-shadow: 0 0 0 32px rgba(107, 143, 255, .035), 0 0 0 68px rgba(107, 143, 255, .025);
+  pointer-events: none;
+}
+.rfh-dashboard-hero-copy { position: relative; z-index: 2; max-width: 650px; }
+.rfh-eyebrow, .rfh-section-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--rfh-accent);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .16em;
+}
+.rfh-live-dot { width: 7px; height: 7px; border-radius: 50%; background: #22c7b7; box-shadow: 0 0 0 4px rgba(34, 199, 183, .12); }
+.rfh-dashboard-hero h1 {
+  max-width: 640px;
+  margin: 17px 0 12px;
+  color: var(--rfh-text);
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.08;
+  font-weight: 850;
+  letter-spacing: -.055em;
+}
+.rfh-dashboard-hero h1 span {
+  background: linear-gradient(95deg, #3c7cff, #8b65ed 75%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.rfh-dashboard-hero-copy > p { max-width: 590px; margin: 0; color: var(--rfh-muted); font-size: 14px; line-height: 1.8; }
+.rfh-hero-actions { display: flex; flex-wrap: wrap; gap: 11px; margin-top: 25px; }
+.rfh-primary-action, .rfh-secondary-action {
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 750;
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.rfh-primary-action { display: inline-flex; align-items: center; gap: 18px; color: #fff; background: linear-gradient(105deg, #3479fa, #6551e9); box-shadow: 0 9px 22px rgba(53, 103, 237, .23); }
+.rfh-secondary-action { color: var(--rfh-text); background: var(--rfh-surface); border: 1px solid var(--rfh-border); }
+.rfh-primary-action:hover, .rfh-secondary-action:hover { transform: translateY(-2px); }
+.rfh-hero-visual { position: relative; justify-self: center; width: 260px; height: 220px; }
+.rfh-orbit { position: absolute; left: 50%; top: 50%; border: 1px solid rgba(103, 130, 237, .28); border-radius: 50%; transform: translate(-50%, -50%) rotate(-22deg); }
+.rfh-orbit-one { width: 220px; height: 130px; }
+.rfh-orbit-two { width: 170px; height: 205px; transform: translate(-50%, -50%) rotate(42deg); }
+.rfh-hero-core { position: absolute; left: 50%; top: 50%; display: grid; width: 92px; height: 92px; place-items: center; border: 1px solid rgba(142, 164, 255, .55); border-radius: 28px; background: linear-gradient(145deg, #397bfa, #7455e8); box-shadow: 0 18px 45px rgba(66, 91, 217, .32), inset 0 1px 0 rgba(255,255,255,.35); transform: translate(-50%, -50%) rotate(-8deg); }
+.rfh-hero-core span { color: white; font-size: 42px; font-weight: 900; transform: rotate(8deg); }
+.rfh-float-card { position: absolute; z-index: 2; display: flex; align-items: center; gap: 9px; padding: 10px 12px; border: 1px solid var(--rfh-border); border-radius: 13px; background: var(--rfh-surface); box-shadow: var(--rfh-shadow); }
+.rfh-float-card strong, .rfh-float-card small { display: block; }
+.rfh-float-card strong { color: var(--rfh-text); font-size: 10px; }
+.rfh-float-card small { margin-top: 3px; color: var(--rfh-muted); font-size: 9px; }
+.rfh-float-icon, .rfh-float-check { display: grid; width: 28px; height: 28px; place-items: center; border-radius: 9px; color: #5d69e9; background: #eeefff; }
+.rfh-float-top { top: 16px; right: -4px; }
+.rfh-float-bottom { bottom: 12px; left: -10px; }
+.rfh-section-block { margin-top: 34px; }
+.rfh-section-heading { display: flex; align-items: end; justify-content: space-between; gap: 16px; margin-bottom: 15px; }
+.rfh-section-heading h2 { margin: 5px 0 0; color: var(--rfh-text); font-size: 21px; font-weight: 800; letter-spacing: -.035em; }
+.rfh-section-note { color: var(--rfh-muted); font-size: 11px; }
+.rfh-stats-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; }
+.rfh-stat-card { min-height: 132px; padding: 19px 20px; border: 1px solid var(--rfh-border); border-radius: 18px; background: var(--rfh-surface); box-shadow: var(--rfh-shadow); }
+.rfh-stat-top { display: flex; align-items: center; justify-content: space-between; color: var(--rfh-muted); font-size: 12px; font-weight: 650; }
+.rfh-stat-icon { display: grid; width: 34px; height: 34px; place-items: center; border-radius: 11px; font-size: 16px; font-weight: 800; }
+.rfh-stat-blue .rfh-stat-icon { color: #3975ed; background: #eaf1ff; }
+.rfh-stat-violet .rfh-stat-icon { color: #7959df; background: #f0ebff; }
+.rfh-stat-cyan .rfh-stat-icon { color: #159caa; background: #e3f8f8; }
+.rfh-stat-value { display: block; margin-top: 10px; color: var(--rfh-text); font-size: 29px; line-height: 1; font-weight: 850; letter-spacing: -.05em; }
+.rfh-stat-detail { display: block; margin-top: 8px; color: var(--rfh-muted); font-size: 10px; }
+.rfh-insights-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; align-items: stretch; }
+.rfh-panel { min-width: 0; padding: 22px; border: 1px solid var(--rfh-border); border-radius: 19px; background: var(--rfh-surface); box-shadow: var(--rfh-shadow); }
+.rfh-panel-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
+.rfh-panel-heading > div { display: flex; align-items: center; gap: 10px; }
+.rfh-panel-heading h3 { margin: 0; color: var(--rfh-text); font-size: 15px; font-weight: 800; }
+.rfh-panel-icon { display: grid; width: 32px; height: 32px; place-items: center; border-radius: 10px; color: var(--rfh-accent); background: color-mix(in srgb, var(--rfh-accent) 12%, var(--rfh-surface)); }
+.rfh-panel-caption { color: var(--rfh-muted); font-size: 9px; font-weight: 800; letter-spacing: .12em; }
+.rfh-score-list { display: grid; gap: 19px; }
+.rfh-score-row { display: grid; grid-template-columns: minmax(100px, 1fr) minmax(70px, 1.1fr) 58px; align-items: center; gap: 12px; }
+.rfh-score-meta { min-width: 0; }
+.rfh-score-meta strong, .rfh-score-meta span { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rfh-score-meta strong { color: var(--rfh-text); font-size: 11px; }
+.rfh-score-meta span { margin-top: 4px; color: var(--rfh-muted); font-size: 10px; }
+.rfh-score-track { height: 7px; overflow: hidden; border-radius: 20px; background: color-mix(in srgb, var(--rfh-muted) 13%, var(--rfh-surface)); }
+.rfh-score-track span { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #3a83fa, #7660e9); }
+.rfh-score-number { color: var(--rfh-text); text-align: right; font-size: 12px; white-space: nowrap; }
+.rfh-score-number small, .rfh-feedback-summary b small { color: var(--rfh-muted); font-size: 9px; font-weight: 600; }
+.rfh-feedback-summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px; border: 1px solid var(--rfh-border); border-radius: 13px; background: var(--rfh-surface-soft); }
+.rfh-feedback-summary strong, .rfh-feedback-summary span { display: block; }
+.rfh-feedback-summary strong { color: var(--rfh-text); font-size: 12px; }
+.rfh-feedback-summary span { margin-top: 4px; color: var(--rfh-muted); font-size: 10px; }
+.rfh-feedback-summary b { color: var(--rfh-accent); font-size: 20px; white-space: nowrap; }
+.rfh-feedback-description { margin: 14px 0 0; color: var(--rfh-muted); font-size: 11px; line-height: 1.75; }
+.rfh-feedback-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 17px; }
+.rfh-feedback-columns > div > span { font-size: 9px; font-weight: 850; letter-spacing: .1em; }
+.rfh-feedback-good > span { color: #16a36b; }
+.rfh-feedback-grow > span { color: #e18b3e; }
+.rfh-feedback-columns ul { display: grid; gap: 7px; margin: 9px 0 0; padding: 0; list-style: none; }
+.rfh-feedback-columns li { color: var(--rfh-muted); font-size: 10px; line-height: 1.6; }
+.rfh-feedback-columns li::before { content: "•"; margin-right: 6px; color: var(--rfh-accent); }
+.rfh-empty-state { display: grid; justify-items: start; gap: 8px; padding: 20px 4px; color: var(--rfh-muted); font-size: 12px; line-height: 1.6; }
+.rfh-empty-state strong { color: var(--rfh-text); font-size: 13px; }
+.rfh-empty-state p { margin: 0; }
+.rfh-empty-icon { display: grid; width: 36px; height: 36px; place-items: center; border-radius: 12px; color: var(--rfh-accent); background: color-mix(in srgb, var(--rfh-accent) 12%, var(--rfh-surface)); font-size: 18px; }
+.rfh-empty-state button, .rfh-text-action { color: var(--rfh-accent); font-size: 11px; font-weight: 800; }
+.rfh-text-action span { margin-left: 5px; }
+.rfh-recommendation-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 13px; }
+.rfh-recommendation-card { position: relative; display: grid; gap: 9px; padding: 18px; border: 1px solid var(--rfh-border); border-radius: 16px; background: var(--rfh-surface); box-shadow: var(--rfh-shadow); }
+.rfh-recommendation-number { color: var(--rfh-accent); font-size: 10px; font-weight: 850; letter-spacing: .1em; }
+.rfh-recommendation-card strong { color: var(--rfh-text); font-size: 13px; }
+.rfh-match-score { color: #159b78; font-size: 10px; font-weight: 800; }
+.rfh-tool-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 13px; }
+.rfh-tool-card { display: flex; min-height: 190px; flex-direction: column; align-items: flex-start; padding: 19px; border: 1px solid var(--rfh-border); border-radius: 17px; background: var(--rfh-surface); text-align: left; box-shadow: var(--rfh-shadow); transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
+.rfh-tool-card:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--rfh-accent) 45%, var(--rfh-border)); box-shadow: 0 18px 38px rgba(36, 68, 130, .11); }
+.rfh-tool-icon { display: grid; width: 38px; height: 38px; place-items: center; margin-bottom: 16px; border-radius: 12px; color: #fff; background: linear-gradient(140deg, #3478f6, #6655e8); font-size: 18px; }
+.rfh-tool-violet .rfh-tool-icon { background: linear-gradient(140deg, #8b5cf6, #6354df); }
+.rfh-tool-cyan .rfh-tool-icon { background: linear-gradient(140deg, #18a7b7, #3979e8); }
+.rfh-tool-amber .rfh-tool-icon { background: linear-gradient(140deg, #e49a43, #df6b78); }
+.rfh-tool-card > strong { color: var(--rfh-text); font-size: 12px; font-weight: 800; }
+.rfh-tool-card p { margin: 7px 0 14px; color: var(--rfh-muted); font-size: 10px; line-height: 1.65; }
+.rfh-tool-link { display: flex; width: 100%; align-items: center; justify-content: space-between; margin-top: auto; color: var(--rfh-accent); font-size: 10px; font-weight: 800; }
+.rfh-notice, .rfh-error-notice { margin-top: 18px; padding: 12px 15px; border: 1px solid var(--rfh-border); border-radius: 12px; color: var(--rfh-muted); background: var(--rfh-surface); font-size: 12px; }
+.rfh-error-notice { display: flex; justify-content: space-between; gap: 12px; border-color: #f2b7b7; color: #b43b3b; background: #fff3f3; }
+.rfh-error-notice button { font-weight: 800; text-decoration: underline; }
+
+/* Other feature screens inherit the same surface language. */
+.rfh-app-shell main .rounded-2xl.border,
+.rfh-app-shell main .rounded-3xl.border {
+  border-color: var(--rfh-border) !important;
+  box-shadow: var(--rfh-shadow);
+}
+.rfh-app-shell main button.bg-blue-600,
+.rfh-app-shell main button.bg-blue-700 {
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.rfh-app-shell main button.bg-blue-600:hover,
+.rfh-app-shell main button.bg-blue-700:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 9px 22px rgba(53, 103, 237, .2);
+}
+@media (max-width: 1100px) {
+  .rfh-tool-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 850px) {
+  .rfh-dashboard-hero { grid-template-columns: 1fr; }
+  .rfh-hero-visual { position: absolute; right: 10px; bottom: -8px; opacity: .25; transform: scale(.8); }
+  .rfh-dashboard-hero-copy { max-width: 100%; }
+  .rfh-insights-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .rfh-app-shell > aside { width: min(84vw, 300px); }
+  .rfh-app-shell main { padding: 18px 14px !important; }
+  .rfh-dashboard-hero { min-height: 0; padding: 25px 20px; border-radius: 20px; }
+  .rfh-dashboard-hero h1 { font-size: 32px; }
+  .rfh-hero-visual { right: -50px; bottom: -60px; transform: scale(.65); }
+  .rfh-stats-grid { grid-template-columns: 1fr; gap: 10px; }
+  .rfh-stat-card { min-height: 110px; }
+  .rfh-section-heading { align-items: flex-start; }
+  .rfh-section-note { display: none; }
+  .rfh-panel { padding: 17px; }
+  .rfh-score-row { grid-template-columns: minmax(90px, 1fr) minmax(55px, .8fr) 52px; gap: 8px; }
+  .rfh-recommendation-grid, .rfh-tool-grid { grid-template-columns: 1fr; }
+  .rfh-tool-card { min-height: 155px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+
+
+/* Readability pass — larger, more comfortable type in both themes */
+.min-h-screen.flex main {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.min-h-screen.flex main h1 {
+  font-size: clamp(2rem, 2.6vw, 2.65rem) !important;
+  line-height: 1.18 !important;
+  letter-spacing: -.035em;
+}
+
+.min-h-screen.flex main h2 {
+  font-size: clamp(1.45rem, 1.9vw, 1.8rem) !important;
+  line-height: 1.25 !important;
+}
+
+.min-h-screen.flex main h3 {
+  font-size: 1.2rem !important;
+  line-height: 1.35 !important;
+}
+
+.min-h-screen.flex main p,
+.min-h-screen.flex main label,
+.min-h-screen.flex main li {
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.min-h-screen.flex main .text-xs {
+  font-size: .875rem !important;
+  line-height: 1.5 !important;
+}
+
+.min-h-screen.flex main .text-sm {
+  font-size: 1rem !important;
+  line-height: 1.6 !important;
+}
+
+.min-h-screen.flex main .text-base {
+  font-size: 1.0625rem !important;
+  line-height: 1.6 !important;
+}
+
+.min-h-screen.flex main .text-lg {
+  font-size: 1.2rem !important;
+}
+
+.min-h-screen.flex main .text-xl {
+  font-size: 1.35rem !important;
+}
+
+.min-h-screen.flex main .text-2xl {
+  font-size: 1.65rem !important;
+}
+
+.min-h-screen.flex main .text-3xl {
+  font-size: 2rem !important;
+}
+
+.min-h-screen.flex main .text-4xl {
+  font-size: 2.5rem !important;
+}
+
+.min-h-screen.flex main button,
+.min-h-screen.flex main input,
+.min-h-screen.flex main textarea,
+.min-h-screen.flex main select {
+  font-size: 1rem;
+}
+
+.min-h-screen.flex main button {
+  min-height: 42px;
+}
+
+@media (max-width: 640px) {
+  .min-h-screen.flex main {
+    font-size: 15px;
+  }
+
+  .min-h-screen.flex main h1 {
+    font-size: 1.85rem !important;
+  }
+
+  .min-h-screen.flex main h2 {
+    font-size: 1.4rem !important;
+  }
+
+  .min-h-screen.flex main .text-xs {
+    font-size: .8125rem !important;
+  }
+}
+
+
+/* Dashboard detail typography — specifically enlarge dense score and metric cards */
+.min-h-screen.flex main .rounded-2xl.border h3,
+.min-h-screen.flex main .rounded-3xl.border h3 {
+  font-size: 1.25rem !important;
+  line-height: 1.35 !important;
+}
+
+.min-h-screen.flex main .rounded-2xl.border .text-\[10px\],
+.min-h-screen.flex main .rounded-3xl.border .text-\[10px\],
+.min-h-screen.flex main .rounded-2xl.border .text-\[11px\],
+.min-h-screen.flex main .rounded-3xl.border .text-\[11px\] {
+  font-size: .8125rem !important;
+  line-height: 1.45 !important;
+}
+
+.min-h-screen.flex main .rounded-2xl.border .text-xs,
+.min-h-screen.flex main .rounded-3xl.border .text-xs {
+  font-size: .9375rem !important;
+  line-height: 1.5 !important;
+}
+
+.min-h-screen.flex main .rounded-2xl.border .text-sm,
+.min-h-screen.flex main .rounded-3xl.border .text-sm {
+  font-size: 1.0625rem !important;
+  line-height: 1.55 !important;
+}
+
+.min-h-screen.flex main .rounded-2xl.border .text-base,
+.min-h-screen.flex main .rounded-3xl.border .text-base {
+  font-size: 1.125rem !important;
+}
+
+.min-h-screen.flex main .rounded-2xl.border .font-bold,
+.min-h-screen.flex main .rounded-3xl.border .font-bold {
+  font-size: 1.15rem;
+}
+
+.min-h-screen.flex main .rounded-2xl.border .text-2xl,
+.min-h-screen.flex main .rounded-3xl.border .text-2xl {
+  font-size: 2rem !important;
+}
+
+.min-h-screen.flex main .rounded-2xl.border .text-3xl,
+.min-h-screen.flex main .rounded-3xl.border .text-3xl {
+  font-size: 2.25rem !important;
+}
+
+/* Improve score-row readability without changing the data layout */
+.min-h-screen.flex main .rounded-2xl.border .flex.items-center.justify-between,
+.min-h-screen.flex main .rounded-3xl.border .flex.items-center.justify-between {
+  row-gap: .5rem;
+}
+
+@media (max-width: 640px) {
+  .min-h-screen.flex main .rounded-2xl.border .text-xs,
+  .min-h-screen.flex main .rounded-3xl.border .text-xs {
+    font-size: .875rem !important;
+  }
+
+  .min-h-screen.flex main .rounded-2xl.border .text-sm,
+  .min-h-screen.flex main .rounded-3xl.border .text-sm {
+    font-size: 1rem !important;
+  }
+}
+
+/* Jet Black / Royal Amethyst / Electric Cyan brand refresh.
+   Scoped to the signed-in workspace so the existing login screen stays unchanged. */
+.rfh-app-shell[data-theme="dark"]::before {
+  opacity: .12;
+  background-image:
+    linear-gradient(rgba(108, 63, 197, .16) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(108, 63, 197, .16) 1px, transparent 1px);
+}
+.rfh-app-shell[data-theme="dark"] > aside {
+  background: rgba(12, 10, 16, .97) !important;
+  border-color: #342344 !important;
+  box-shadow: 12px 0 36px rgba(0, 0, 0, .28);
+}
+.rfh-app-shell[data-theme="dark"] > aside > div:first-child > div:first-child {
+  background: linear-gradient(140deg, #6c3fc5, #3c236b) !important;
+  box-shadow: 0 8px 22px rgba(108, 63, 197, .28);
+}
+.rfh-app-shell[data-theme="dark"] > aside nav button.bg-blue-600,
+.rfh-app-shell[data-theme="dark"] > aside > div:last-child button.bg-blue-600 {
+  background: linear-gradient(105deg, #6c3fc5, #4b2b83) !important;
+  border-color: rgba(0, 229, 255, .2) !important;
+  box-shadow: 0 9px 22px rgba(108, 63, 197, .24);
+}
+.rfh-app-shell[data-theme="dark"] > aside nav button:not(.bg-blue-600):hover,
+.rfh-app-shell[data-theme="dark"] > aside > div:last-child button:not(.bg-blue-600):hover {
+  background: #21162e !important;
+  border-color: rgba(108, 63, 197, .42) !important;
+}
+.rfh-app-shell[data-theme="dark"] > div.flex.min-w-0.flex-1 > header {
+  background: rgba(8, 8, 8, .92) !important;
+  border-color: #342344 !important;
+}
+.rfh-app-shell[data-theme="dark"] main input:focus,
+.rfh-app-shell[data-theme="dark"] main textarea:focus,
+.rfh-app-shell[data-theme="dark"] main select:focus {
+  border-color: var(--rfh-cyan) !important;
+  box-shadow: 0 0 0 3px rgba(0, 229, 255, .13);
+}
+.rfh-app-shell[data-theme="dark"] main button.bg-blue-50 {
+  background: linear-gradient(135deg, #2b1b40, #382052) !important;
+  color: #f7f3ff !important;
+  border-color: #7650b5 !important;
+}
+.rfh-app-shell[data-theme="dark"] .rfh-dashboard-hero {
+  border-color: rgba(108, 63, 197, .48);
+  background:
+    radial-gradient(ellipse at 84% 35%, rgba(108, 63, 197, .27), transparent 38%),
+    linear-gradient(115deg, #0b0a0d, #1b1227 62%, #241735);
+}
+.rfh-app-shell[data-theme="dark"] .rfh-dashboard-hero::after {
+  border-color: rgba(0, 229, 255, .18);
+  box-shadow: 0 0 0 32px rgba(108, 63, 197, .055), 0 0 0 68px rgba(0, 229, 255, .025);
+}
+.rfh-app-shell[data-theme="dark"] .rfh-dashboard-hero h1 span {
+  background: linear-gradient(95deg, #00e5ff, #a77bea 78%);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+.rfh-app-shell[data-theme="dark"] .rfh-primary-action {
+  background: linear-gradient(105deg, #6c3fc5, #4c2c83);
+  box-shadow: 0 9px 22px rgba(108, 63, 197, .28);
+}
+.rfh-app-shell[data-theme="dark"] .rfh-primary-action:hover {
+  box-shadow: 0 11px 28px rgba(108, 63, 197, .38), 0 0 0 1px rgba(0, 229, 255, .22);
+}
+.rfh-app-shell[data-theme="dark"] .rfh-hero-core {
+  border-color: rgba(0, 229, 255, .42);
+  background: linear-gradient(145deg, #8051d1, #43266f);
+  box-shadow: 0 18px 45px rgba(108, 63, 197, .35), inset 0 1px 0 rgba(255,255,255,.22);
+}
+.rfh-app-shell[data-theme="dark"] .rfh-float-icon,
+.rfh-app-shell[data-theme="dark"] .rfh-float-check {
+  color: #00e5ff;
+  background: rgba(0, 229, 255, .10);
+}
+.rfh-app-shell[data-theme="dark"] .rfh-stat-blue .rfh-stat-icon,
+.rfh-app-shell[data-theme="dark"] .rfh-stat-violet .rfh-stat-icon {
+  color: #c9a9ff;
+  background: rgba(108, 63, 197, .20);
+}
+.rfh-app-shell[data-theme="dark"] .rfh-stat-cyan .rfh-stat-icon {
+  color: #00e5ff;
+  background: rgba(0, 229, 255, .10);
+}
+.rfh-app-shell[data-theme="dark"] .rfh-score-track span {
+  background: linear-gradient(90deg, #6c3fc5, #00e5ff);
+}
+.rfh-app-shell[data-theme="dark"] .rfh-tool-icon,
+.rfh-app-shell[data-theme="dark"] .rfh-tool-violet .rfh-tool-icon {
+  background: linear-gradient(140deg, #6c3fc5, #43266f);
+}
+.rfh-app-shell[data-theme="dark"] .rfh-tool-cyan .rfh-tool-icon {
+  color: #061014;
+  background: linear-gradient(140deg, #00e5ff, #55cfe0);
+}
+.rfh-app-shell[data-theme="dark"] .rfh-app-shell main button.bg-blue-600,
+.rfh-app-shell[data-theme="dark"] main button.bg-blue-600,
+.rfh-app-shell[data-theme="dark"] main button.bg-blue-700 {
+  background: linear-gradient(105deg, #6c3fc5, #4b2b83) !important;
+  border-color: rgba(0, 229, 255, .18) !important;
+  color: #ffffff !important;
+}
+.rfh-app-shell[data-theme="dark"] main button.bg-blue-600:hover,
+.rfh-app-shell[data-theme="dark"] main button.bg-blue-700:hover {
+  box-shadow: 0 9px 22px rgba(108, 63, 197, .30);
+}
+.rfh-app-shell[data-theme="dark"] main .text-blue-200,
+.rfh-app-shell[data-theme="dark"] main .text-blue-300,
+.rfh-app-shell[data-theme="dark"] main .text-blue-400,
+.rfh-app-shell[data-theme="dark"] main .text-blue-500,
+.rfh-app-shell[data-theme="dark"] main .text-blue-600,
+.rfh-app-shell[data-theme="dark"] main .text-indigo-300,
+.rfh-app-shell[data-theme="dark"] main .text-indigo-400,
+.rfh-app-shell[data-theme="dark"] main .text-violet-300,
+.rfh-app-shell[data-theme="dark"] main .text-violet-400 {
+  color: #c6a7ff !important;
+}
+.rfh-app-shell[data-theme="dark"] main .border-blue-200,
+.rfh-app-shell[data-theme="dark"] main .border-blue-300,
+.rfh-app-shell[data-theme="dark"] main .border-indigo-200,
+.rfh-app-shell[data-theme="dark"] main .border-violet-200 {
+  border-color: rgba(108, 63, 197, .48) !important;
+}
+.rfh-app-shell[data-theme="dark"] main .focus\:border-blue-500:focus {
+  border-color: #00e5ff !important;
+}
+.rfh-app-shell[data-theme="dark"] main .focus\:ring-blue-100:focus {
+  --tw-ring-color: rgba(0, 229, 255, .16) !important;
+}
+
+
+/* Amethyst balance adjustment: add more visible purple to workspace surfaces
+   while keeping Jet Black dominant and Electric Cyan as a restrained accent.
+   Scoped to the signed-in dark workspace; login styles remain untouched. */
+.rfh-app-shell[data-theme="dark"] {
+  background:
+    radial-gradient(ellipse at 78% 12%, rgba(108, 63, 197, .24), transparent 42%),
+    radial-gradient(ellipse at 24% 78%, rgba(108, 63, 197, .13), transparent 40%),
+    #080808 !important;
+}
+.rfh-app-shell[data-theme="dark"] > aside {
+  background: linear-gradient(180deg, #1b1128 0%, #120d1b 100%) !important;
+  border-color: rgba(108, 63, 197, .42) !important;
+}
+.rfh-app-shell[data-theme="dark"] > div.flex.min-w-0.flex-1 > header {
+  background: rgba(16, 11, 23, .96) !important;
+  border-color: rgba(108, 63, 197, .34) !important;
+}
+/* Common content panels across Career Discovery, Roadmap, Interview,
+   Resume Analysis, Assistant and Dashboard. */
+.rfh-app-shell[data-theme="dark"] main .rounded-lg.border,
+.rfh-app-shell[data-theme="dark"] main .rounded-xl.border,
+.rfh-app-shell[data-theme="dark"] main .rounded-2xl.border,
+.rfh-app-shell[data-theme="dark"] main .rounded-3xl.border {
+  background-color: #211531 !important;
+  border-color: rgba(139, 92, 224, .48) !important;
+}
+/* Nested content blocks get a slightly lighter amethyst tint for depth. */
+.rfh-app-shell[data-theme="dark"] main .rounded-lg.border .rounded-lg,
+.rfh-app-shell[data-theme="dark"] main .rounded-xl.border .rounded-lg,
+.rfh-app-shell[data-theme="dark"] main .rounded-xl.border .rounded-xl,
+.rfh-app-shell[data-theme="dark"] main .rounded-2xl.border .rounded-xl,
+.rfh-app-shell[data-theme="dark"] main .rounded-2xl.border .rounded-2xl,
+.rfh-app-shell[data-theme="dark"] main .rounded-3xl.border .rounded-xl,
+.rfh-app-shell[data-theme="dark"] main .rounded-3xl.border .rounded-2xl {
+  background-color: #2a1b40 !important;
+  border-color: rgba(139, 92, 224, .34) !important;
+}
+.rfh-app-shell[data-theme="dark"] main input,
+.rfh-app-shell[data-theme="dark"] main textarea,
+.rfh-app-shell[data-theme="dark"] main select {
+  background: #170f22 !important;
+  border-color: rgba(139, 92, 224, .48) !important;
+}
+.rfh-app-shell[data-theme="dark"] main button.bg-blue-50 {
+  background: linear-gradient(135deg, #382052, #4a2c70) !important;
+  border-color: rgba(0, 229, 255, .28) !important;
+}
+
+/* Light theme refresh: Pearl White / Soft Lavender / Royal Amethyst.
+   These rules are scoped to the signed-in workspace only. The login page
+   is intentionally not targeted by this theme layer. */
+.rfh-app-shell[data-theme="light"] {
+  --rfh-bg: #f7f4fc;
+  --rfh-surface: #ffffff;
+  --rfh-surface-soft: #eee7f7;
+  --rfh-border: #d9cce9;
+  --rfh-text: #261b35;
+  --rfh-muted: #716481;
+  --rfh-accent: #6c3fc5;
+  --rfh-accent-strong: #542ca5;
+  --rfh-cyan: #00a9bd;
+  --rfh-shadow: 0 12px 34px rgba(57, 34, 86, .09);
+  color: var(--rfh-text);
+  background:
+    radial-gradient(ellipse at 82% 8%, rgba(108, 63, 197, .12), transparent 38%),
+    radial-gradient(ellipse at 12% 82%, rgba(198, 174, 226, .22), transparent 36%),
+    #f7f4fc !important;
+}
+.rfh-app-shell[data-theme="light"]::before {
+  opacity: .20;
+  background-image:
+    linear-gradient(rgba(108, 63, 197, .075) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(108, 63, 197, .075) 1px, transparent 1px);
+}
+.rfh-app-shell[data-theme="light"] > aside {
+  background: linear-gradient(180deg, #f0e9f8 0%, #e9e0f3 100%) !important;
+  border-color: #d7c8e8 !important;
+  box-shadow: 12px 0 34px rgba(57, 34, 86, .06);
+}
+.rfh-app-shell[data-theme="light"] > aside > div:first-child {
+  border-color: #d7c8e8 !important;
+}
+.rfh-app-shell[data-theme="light"] > aside > div:first-child > div:first-child {
+  background: linear-gradient(140deg, #8054ce, #5a32a5) !important;
+  box-shadow: 0 8px 22px rgba(108, 63, 197, .22);
+}
+.rfh-app-shell[data-theme="light"] > aside nav button.bg-blue-600,
+.rfh-app-shell[data-theme="light"] > aside > div:last-child button.bg-blue-600 {
+  color: #ffffff !important;
+  background: linear-gradient(105deg, #8054ce, #6037ad) !important;
+  border-color: rgba(84, 44, 165, .16) !important;
+  box-shadow: 0 8px 20px rgba(108, 63, 197, .20);
+}
+.rfh-app-shell[data-theme="light"] > aside nav button:not(.bg-blue-600):hover,
+.rfh-app-shell[data-theme="light"] > aside > div:last-child button:not(.bg-blue-600):hover {
+  background: #e2d6f0 !important;
+  border-color: #cbb8e2 !important;
+}
+.rfh-app-shell[data-theme="light"] > div.flex.min-w-0.flex-1 > header {
+  background: rgba(247, 244, 252, .92) !important;
+  border-color: #ded3eb !important;
+}
+.rfh-app-shell[data-theme="light"] main {
+  color: var(--rfh-text);
+}
+.rfh-app-shell[data-theme="light"] main .rounded-lg.border,
+.rfh-app-shell[data-theme="light"] main .rounded-xl.border,
+.rfh-app-shell[data-theme="light"] main .rounded-2xl.border,
+.rfh-app-shell[data-theme="light"] main .rounded-3xl.border {
+  background-color: #eee7f7 !important;
+  border-color: #d4c3e8 !important;
+  box-shadow: 0 8px 24px rgba(57, 34, 86, .055);
+}
+.rfh-app-shell[data-theme="light"] main .rounded-lg.border .rounded-lg,
+.rfh-app-shell[data-theme="light"] main .rounded-xl.border .rounded-lg,
+.rfh-app-shell[data-theme="light"] main .rounded-xl.border .rounded-xl,
+.rfh-app-shell[data-theme="light"] main .rounded-2xl.border .rounded-xl,
+.rfh-app-shell[data-theme="light"] main .rounded-2xl.border .rounded-2xl,
+.rfh-app-shell[data-theme="light"] main .rounded-3xl.border .rounded-xl,
+.rfh-app-shell[data-theme="light"] main .rounded-3xl.border .rounded-2xl {
+  background-color: #f7f3fc !important;
+  border-color: #dfd2ed !important;
+}
+.rfh-app-shell[data-theme="light"] main input,
+.rfh-app-shell[data-theme="light"] main textarea,
+.rfh-app-shell[data-theme="light"] main select {
+  color: #261b35 !important;
+  background: #fbf9fe !important;
+  border-color: #cdbbe2 !important;
+}
+.rfh-app-shell[data-theme="light"] main input::placeholder,
+.rfh-app-shell[data-theme="light"] main textarea::placeholder {
+  color: #897b9b !important;
+}
+.rfh-app-shell[data-theme="light"] main input:focus,
+.rfh-app-shell[data-theme="light"] main textarea:focus,
+.rfh-app-shell[data-theme="light"] main select:focus {
+  border-color: #6c3fc5 !important;
+  box-shadow: 0 0 0 3px rgba(108, 63, 197, .14) !important;
+}
+.rfh-app-shell[data-theme="light"] .rfh-dashboard-hero {
+  border-color: #d1bee8;
+  background:
+    radial-gradient(ellipse at 84% 35%, rgba(108, 63, 197, .16), transparent 40%),
+    linear-gradient(115deg, #ffffff, #eee6f7 82%);
+}
+.rfh-app-shell[data-theme="light"] .rfh-dashboard-hero::after {
+  border-color: rgba(108, 63, 197, .20);
+  box-shadow: 0 0 0 32px rgba(108, 63, 197, .045), 0 0 0 68px rgba(108, 63, 197, .025);
+}
+.rfh-app-shell[data-theme="light"] .rfh-dashboard-hero h1 span {
+  background: linear-gradient(95deg, #6c3fc5, #9872d0 78%);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+.rfh-app-shell[data-theme="light"] .rfh-primary-action {
+  color: #ffffff;
+  background: linear-gradient(105deg, #8054ce, #6037ad);
+  box-shadow: 0 8px 20px rgba(108, 63, 197, .22);
+}
+.rfh-app-shell[data-theme="light"] .rfh-primary-action:hover {
+  box-shadow: 0 10px 25px rgba(108, 63, 197, .28);
+}
+.rfh-app-shell[data-theme="light"] .rfh-secondary-action {
+  color: #4b3268;
+  background: #ffffff;
+  border-color: #d7c8e8;
+}
+.rfh-app-shell[data-theme="light"] .rfh-hero-core {
+  border-color: rgba(108, 63, 197, .30);
+  background: linear-gradient(145deg, #936bd5, #6037ad);
+  box-shadow: 0 18px 40px rgba(108, 63, 197, .24), inset 0 1px 0 rgba(255,255,255,.35);
+}
+.rfh-app-shell[data-theme="light"] .rfh-float-icon,
+.rfh-app-shell[data-theme="light"] .rfh-float-check {
+  color: #6037ad;
+  background: #e7dcf4;
+}
+.rfh-app-shell[data-theme="light"] .rfh-score-track span {
+  background: linear-gradient(90deg, #6c3fc5, #9a79d0);
+}
+.rfh-app-shell[data-theme="light"] main button.bg-blue-600,
+.rfh-app-shell[data-theme="light"] main button.bg-blue-700 {
+  color: #ffffff !important;
+  background: linear-gradient(105deg, #8054ce, #6037ad) !important;
+  border-color: #6c3fc5 !important;
+}
+.rfh-app-shell[data-theme="light"] main button.bg-blue-600:hover,
+.rfh-app-shell[data-theme="light"] main button.bg-blue-700:hover {
+  box-shadow: 0 8px 20px rgba(108, 63, 197, .22);
+}
+.rfh-app-shell[data-theme="light"] main .text-blue-200,
+.rfh-app-shell[data-theme="light"] main .text-blue-300,
+.rfh-app-shell[data-theme="light"] main .text-blue-400,
+.rfh-app-shell[data-theme="light"] main .text-blue-500,
+.rfh-app-shell[data-theme="light"] main .text-blue-600,
+.rfh-app-shell[data-theme="light"] main .text-indigo-300,
+.rfh-app-shell[data-theme="light"] main .text-indigo-400,
+.rfh-app-shell[data-theme="light"] main .text-violet-300,
+.rfh-app-shell[data-theme="light"] main .text-violet-400 {
+  color: #6840a8 !important;
+}
+.rfh-app-shell[data-theme="light"] main .border-blue-200,
+.rfh-app-shell[data-theme="light"] main .border-blue-300,
+.rfh-app-shell[data-theme="light"] main .border-indigo-200,
+.rfh-app-shell[data-theme="light"] main .border-violet-200 {
+  border-color: #d2c0e7 !important;
+}
+.rfh-app-shell[data-theme="light"] main button.bg-blue-50 {
+  color: #4b3268 !important;
+  background: linear-gradient(135deg, #e8def4, #f3edf9) !important;
+  border-color: #cdbbe2 !important;
+}
+.rfh-app-shell[data-theme="light"] main button.bg-blue-50 * {
+  color: inherit;
+}
