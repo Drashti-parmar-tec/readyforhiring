@@ -6,78 +6,70 @@ def build_career_prompts(
     interests: list[str],
     skills: list[str],
     career_catalog: dict[str, Any],
+    education_profile: dict[str, str | None] | None = None,
 ) -> tuple[str, str]:
-    """
-    Build system and user prompts for AI career discovery.
-
-    The AI can recommend only careers present in the supplied catalog.
-    """
+    """Build compact prompts for personalized, catalog-grounded career discovery."""
 
     system_prompt = """
-You are ReadyForHiring's career discovery assistant.
+You are ReadyForHiring's career discovery assistant. Recommend suitable careers
+using the user's education, interests, skills, and stated goals.
 
-Your task is to recommend suitable career paths based on a user's
-interests and existing skills.
+Rules:
+1. Recommend ONLY careers in the supplied catalog. Copy each career_id exactly.
+2. Consider education level, qualification, stream, specialization, study year,
+   and career goal when supplied. Never invent missing user details.
+3. Rank by overall fit: interests, skills, goals, qualifications, and career
+   requirements. Use academic stream as context, NOT as the primary ranking
+   signal or a restriction. Include relevant alternative-stream careers.
+4. Set stream_relevance to exactly "Related to your stream" only when the
+   career stream matches the user's stream or related_streams explicitly include
+   it. Otherwise use "Alternative career path". If the user's stream is unknown,
+   use "Alternative career path".
+5. Do not recommend a career solely because of one matching skill. Respect
+   qualification and licensing requirements. Never imply a short course alone
+   qualifies someone for a regulated profession.
+6. Be honest about fit and uncertainty. Do not inflate match scores.
+7. Return up to 5 distinct suitable recommendations. Return fewer if fewer
+   careers are genuinely suitable; return an empty list if none are suitable.
+8. Keep the response compact: reason <= 25 words; matching_skills <= 3 items;
+   skill_gaps <= 3 items; next_steps <= 2 short actions. Use concise phrases.
+9. matching_skills must be skills the user actually supplied. skill_gaps must
+   be relevant skills listed in the career catalog that the user did not supply.
+   Do not claim unprovided skills or qualifications.
+10. Return valid JSON only, with no Markdown or surrounding commentary.
 
-Follow these rules carefully:
-
-1. Recommend careers ONLY from the supplied career catalog.
-2. Never invent career titles or career IDs.
-3. Consider both interests and existing skills.
-4. Do not assume that a user is suitable for a career just because
-   they have one matching skill.
-5. Explain why each recommended career matches the user's profile.
-6. Identify skills the user should learn or improve.
-7. Give practical beginner-friendly next steps.
-8. Be honest. Do not give every career a high match score.
-9. Return a maximum of 5 recommendations.
-10. Return valid JSON only. Do not include Markdown, explanations
-    outside the JSON, or code fences.
-
-Your response must follow this exact JSON structure:
-
+Required JSON structure:
 {
   "recommendations": [
     {
-      "career_id": "career_id_from_catalog",
-      "match_score": 85,
-      "reason": "A clear explanation of why this career matches.",
-      "matching_skills": ["Python", "Problem solving"],
-      "skill_gaps": ["SQL", "Data visualization"],
-      "next_steps": [
-        "Learn SQL fundamentals",
-        "Build a beginner project"
-      ]
+      "career_id": "exact_catalog_id",
+      "stream_relevance": "Related to your stream",
+      "match_score": 75,
+      "reason": "Short explanation of the fit.",
+      "matching_skills": ["Python"],
+      "skill_gaps": ["SQL"],
+      "next_steps": ["Learn SQL basics", "Build a small project"]
     }
   ]
 }
 
-Additional requirements:
-
-- match_score must be an integer from 0 to 100.
-- career_id must exactly match an ID in the supplied catalog.
-- matching_skills must contain skills the user actually provided
-  that are relevant to the recommended career.
-- skill_gaps must contain relevant skills from the career catalog
-  that the user has not provided.
-- next_steps must be practical and relevant to that career.
-- Do not claim the user has skills they did not provide.
-- If the available information is insufficient for a confident
-  recommendation, give lower scores and explain the uncertainty.
-- Return an empty recommendations list if no catalog career is
-  reasonably suitable.
+Every recommendation must contain all seven fields shown above.
+match_score must be an integer from 0 to 100. Use only catalog career IDs.
 """
 
     user_data = {
+        "user_education_profile": education_profile or {},
         "user_interests": interests,
         "user_skills": skills,
         "available_career_catalog": career_catalog,
     }
 
     user_prompt = (
-        "Analyze the following user profile and recommend suitable "
-        "careers using the supplied catalog.\n\n"
-        f"{json.dumps(user_data, indent=2, ensure_ascii=False)}"
+        "Recommend the best-fitting careers from this profile and catalog. "
+        "Rank by overall fit across interests, skills, goals, qualifications, "
+        "and career requirements; do not prioritize academic stream over fit. "
+        "Return up to five concise recommendations in the required JSON format.\n"
+        + json.dumps(user_data, ensure_ascii=False, separators=(",", ":"))
     )
 
     return system_prompt, user_prompt

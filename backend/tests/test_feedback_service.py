@@ -1,10 +1,12 @@
 
+import json
 from types import SimpleNamespace
 from unittest.mock import Mock
 from uuid import uuid4
 
 import pytest
 
+from app.services import feedback_service
 from app.services.feedback_service import (
     FeedbackServiceError,
     generate_interview_feedback,
@@ -12,22 +14,53 @@ from app.services.feedback_service import (
 
 INTERVIEW_ID = uuid4()
 
+RESUME_TEXT = """
+Python developer with experience in backend development,
+REST APIs, databases, and software testing.
+"""
+
 
 def valid_feedback_response() -> str:
-    return """
-    {
-        "overall_score": 78,
-        "strengths": [
-            "Demonstrates understanding of REST APIs",
-            "Explains basic testing practices"
-        ],
-        "improvements": [
-            "Provide more specific technical examples",
-            "Explain production security in greater detail"
-        ],
-        "summary": "The candidate demonstrates a good foundation in backend development but needs more detailed practical explanations."
-    }
-    """
+    return json.dumps(
+        {
+            "overall_score": 78,
+            "strengths": [
+                "Demonstrates understanding of REST APIs",
+                "Explains basic testing practices",
+            ],
+            "improvements": [
+                "Provide more specific technical examples",
+                "Explain production security in greater detail",
+            ],
+            "summary": (
+                "The candidate demonstrates a good foundation in "
+                "backend development but needs more detailed practical explanations."
+            ),
+            "round_feedback": [
+                {
+                    "round_number": 1,
+                    "score": 80,
+                    "strengths": ["Communicates background clearly"],
+                    "improvements": ["Give more detailed examples"],
+                    "summary": "A good introduction and explanation of experience.",
+                },
+                {
+                    "round_number": 2,
+                    "score": 76,
+                    "strengths": ["Shows understanding of projects"],
+                    "improvements": ["Explain technical decisions more clearly"],
+                    "summary": "Demonstrates practical project knowledge.",
+                },
+                {
+                    "round_number": 3,
+                    "score": 78,
+                    "strengths": ["Understands basic programming logic"],
+                    "improvements": ["Practice problem-solving explanations"],
+                    "summary": "Shows a reasonable foundation in programming logic.",
+                },
+            ],
+        }
+    )
 
 
 def mock_groq_client(responses: list[str | None]):
@@ -63,23 +96,41 @@ def sample_turns() -> list[dict[str, str]]:
     ]
 
 
+def configure_feedback_service(monkeypatch, client):
+    monkeypatch.setattr(
+        feedback_service,
+        "get_settings",
+        lambda: SimpleNamespace(GROQ_MODEL_FAST="test-model"),
+    )
+
+    monkeypatch.setattr(
+        feedback_service,
+        "get_groq_client",
+        lambda: client,
+    )
+
+    monkeypatch.setattr(
+        feedback_service,
+        "call_with_rate_limit_retry",
+        lambda operation: operation(),
+    )
+
+    monkeypatch.setattr(
+        feedback_service,
+        "build_feedback_prompts",
+        lambda **kwargs: ("system prompt", "feedback prompt"),
+    )
+
+
 def test_generates_valid_feedback(monkeypatch):
     client, create = mock_groq_client(
         [valid_feedback_response()]
     )
-
-    monkeypatch.setattr(
-        "app.services.feedback_service.get_settings",
-        lambda: SimpleNamespace(GROQ_MODEL_FAST="test-model"),
-    )
-    monkeypatch.setattr(
-        "app.services.feedback_service.get_groq_client",
-        lambda: client,
-    )
+    configure_feedback_service(monkeypatch, client)
 
     result = generate_interview_feedback(
         interview_id=INTERVIEW_ID,
-        role="Software Developer",
+        resume_text=RESUME_TEXT,
         interview_turns=sample_turns(),
     )
 
@@ -87,6 +138,14 @@ def test_generates_valid_feedback(monkeypatch):
     assert result.overall_score == 78
     assert len(result.strengths) >= 1
     assert len(result.improvements) >= 1
+
+    assert len(result.round_feedback) == 3
+    assert [item.round_number for item in result.round_feedback] == [
+        1,
+        2,
+        3,
+    ]
+
     create.assert_called_once()
 
 
@@ -97,19 +156,11 @@ def test_rejects_invalid_feedback_and_retries(monkeypatch):
             valid_feedback_response(),
         ]
     )
-
-    monkeypatch.setattr(
-        "app.services.feedback_service.get_settings",
-        lambda: SimpleNamespace(GROQ_MODEL_FAST="test-model"),
-    )
-    monkeypatch.setattr(
-        "app.services.feedback_service.get_groq_client",
-        lambda: client,
-    )
+    configure_feedback_service(monkeypatch, client)
 
     result = generate_interview_feedback(
         interview_id=INTERVIEW_ID,
-        role="Software Developer",
+        resume_text=RESUME_TEXT,
         interview_turns=sample_turns(),
     )
 
@@ -124,20 +175,15 @@ def test_fails_after_invalid_feedback_retry(monkeypatch):
             '{"overall_score": 150}',
         ]
     )
+    configure_feedback_service(monkeypatch, client)
 
-    monkeypatch.setattr(
-        "app.services.feedback_service.get_settings",
-        lambda: SimpleNamespace(GROQ_MODEL_FAST="test-model"),
-    )
-    monkeypatch.setattr(
-        "app.services.feedback_service.get_groq_client",
-        lambda: client,
-    )
-
-    with pytest.raises(FeedbackServiceError):
+    with pytest.raises(
+        FeedbackServiceError,
+        match="could not generate valid interview feedback",
+    ):
         generate_interview_feedback(
             interview_id=INTERVIEW_ID,
-            role="Software Developer",
+            resume_text=RESUME_TEXT,
             interview_turns=sample_turns(),
         )
 
@@ -146,22 +192,40 @@ def test_fails_after_invalid_feedback_retry(monkeypatch):
 
 def test_fails_when_model_is_not_configured(monkeypatch):
     monkeypatch.setattr(
-        "app.services.feedback_service.get_settings",
+        feedback_service,
+        "get_settings",
         lambda: SimpleNamespace(GROQ_MODEL_FAST=""),
     )
 
-    with pytest.raises(FeedbackServiceError):
+    with pytest.raises(
+        FeedbackServiceError,
+        match="not configured",
+    ):
         generate_interview_feedback(
             interview_id=INTERVIEW_ID,
-            role="Software Developer",
+            resume_text=RESUME_TEXT,
             interview_turns=sample_turns(),
         )
 
 
-def test_rejects_incomplete_interview():
-    with pytest.raises(ValueError, match="six interview turns"):
+def test_rejects_incomplete_interview(monkeypatch):
+    client, _ = mock_groq_client(
+        [valid_feedback_response()]
+    )
+    configure_feedback_service(monkeypatch, client)
+
+    monkeypatch.setattr(
+        feedback_service,
+        "build_feedback_prompts",
+        Mock(side_effect=ValueError("six interview turns are required")),
+    )
+
+    with pytest.raises(
+        FeedbackServiceError,
+        match="incomplete",
+    ):
         generate_interview_feedback(
             interview_id=INTERVIEW_ID,
-            role="Software Developer",
+            resume_text=RESUME_TEXT,
             interview_turns=sample_turns()[:3],
         )

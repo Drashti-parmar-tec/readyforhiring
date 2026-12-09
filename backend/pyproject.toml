@@ -13,6 +13,10 @@ dependencies = [
     "groq",
     "pypdf",
     "python-multipart",
+    "pwdlib[argon2]",
+    "PyJWT",
+    "alembic",
+    "email-validator",
 ]
 
 [dependency-groups]

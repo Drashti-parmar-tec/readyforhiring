@@ -1,3 +1,4 @@
+
 import httpx
 from groq import RateLimitError
 
@@ -6,9 +7,11 @@ from app.services.groq_client import call_with_rate_limit_retry
 
 def test_rate_limit_retries_once(monkeypatch):
     attempts = {"count": 0}
+    sleep_durations = []
 
     def fake_sleep(seconds):
-        assert seconds == 2
+        sleep_durations.append(seconds)
+        assert seconds == 5
 
     monkeypatch.setattr(
         "app.services.groq_client.time.sleep",
@@ -37,3 +40,4 @@ def test_rate_limit_retries_once(monkeypatch):
 
     assert result == "Success"
     assert attempts["count"] == 2
+    assert sleep_durations == [5]

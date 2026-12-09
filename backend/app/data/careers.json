@@ -1,4 +1,3 @@
-
 {
   "careers": [
     {
@@ -35,6 +34,10 @@
         "Task Management Application",
         "Library Management System",
         "Personal Portfolio Website"
+      ],
+      "stream": "Computer Science & IT",
+      "related_streams": [
+        "Computer Science & IT"
       ]
     },
     {
@@ -71,6 +74,10 @@
         "Sales Analysis Dashboard",
         "Customer Churn Analysis",
         "Student Performance Analysis"
+      ],
+      "stream": "Computer Science & IT",
+      "related_streams": [
+        "Computer Science & IT"
       ]
     },
     {
@@ -107,6 +114,10 @@
         "Network Traffic Analysis",
         "Basic Log Monitoring System",
         "Password Strength Checker"
+      ],
+      "stream": "Computer Science & IT",
+      "related_streams": [
+        "Computer Science & IT"
       ]
     },
     {
@@ -142,6 +153,10 @@
         "Personal Portfolio",
         "Weather Application",
         "Interactive Dashboard"
+      ],
+      "stream": "Computer Science & IT",
+      "related_streams": [
+        "Computer Science & IT"
       ]
     },
     {
@@ -178,6 +193,10 @@
         "Student Management API",
         "Library Backend System",
         "Task Management API"
+      ],
+      "stream": "Computer Science & IT",
+      "related_streams": [
+        "Computer Science & IT"
       ]
     },
     {
@@ -213,6 +232,10 @@
         "Mobile App Prototype",
         "E-commerce Website Redesign",
         "Student Dashboard Design"
+      ],
+      "stream": "Design & Creative Arts",
+      "related_streams": [
+        "Design & Creative Arts"
       ]
     },
     {
@@ -249,6 +272,10 @@
         "House Price Prediction",
         "Customer Purchase Prediction",
         "Student Performance Prediction"
+      ],
+      "stream": "Computer Science & IT",
+      "related_streams": [
+        "Computer Science & IT"
       ]
     },
     {
@@ -285,6 +312,3641 @@
         "Deploy a Static Website",
         "Automated Backup Script",
         "Cloud-Based Application Deployment"
+      ],
+      "stream": "Computer Science & IT",
+      "related_streams": [
+        "Computer Science & IT"
+      ]
+    },
+    {
+      "id": "registered-nurse",
+      "title": "Registered Nurse",
+      "description": "Provides patient care, monitors health conditions, administers prescribed treatments, and works with doctors and other healthcare professionals. Required registration and eligibility depend on the qualification and local nursing regulations.",
+      "interests": [
+        "nursing",
+        "patient care",
+        "healthcare",
+        "medical science",
+        "helping people"
+      ],
+      "technical_skills": [
+        "Patient Assessment",
+        "Vital Signs Monitoring",
+        "Medication Administration",
+        "Clinical Documentation",
+        "Infection Control",
+        "Basic Life Support"
+      ],
+      "soft_skills": [
+        "Empathy",
+        "Communication",
+        "Attention to detail",
+        "Teamwork",
+        "Emotional resilience"
+      ],
+      "tools": [
+        "Electronic Health Records",
+        "Patient Monitoring Equipment",
+        "Clinical Documentation Systems"
+      ],
+      "beginner_projects": [
+        "Create a Patient Vital Signs Observation Chart",
+        "Prepare a Nursing Care Plan Case Study",
+        "Develop a Patient Education Guide"
+      ],
+      "stream": "Nursing",
+      "related_streams": [
+        "Nursing"
+      ]
+    },
+    {
+      "id": "cardiac-care-nurse",
+      "title": "Cardiac Care Nurse",
+      "description": "Supports patients with heart and cardiovascular conditions in hospitals and specialist cardiac units. Usually requires an appropriate nursing qualification, professional registration, and relevant clinical experience or specialist training.",
+      "interests": [
+        "cardiology",
+        "heart health",
+        "cardiac care",
+        "nursing",
+        "patient monitoring"
+      ],
+      "technical_skills": [
+        "ECG Monitoring",
+        "Vital Signs Monitoring",
+        "Cardiac Patient Assessment",
+        "Medication Safety",
+        "Clinical Documentation",
+        "Emergency Response"
+      ],
+      "soft_skills": [
+        "Calm decision making",
+        "Attention to detail",
+        "Communication",
+        "Empathy",
+        "Teamwork"
+      ],
+      "tools": [
+        "ECG Machine",
+        "Cardiac Monitor",
+        "Electronic Health Records",
+        "Defibrillator (clinical use)"
+      ],
+      "beginner_projects": [
+        "Prepare an ECG Basics Learning Portfolio",
+        "Create a Cardiac Patient Observation Chart",
+        "Write a Heart Health Patient Education Plan"
+      ],
+      "stream": "Nursing",
+      "related_streams": [
+        "Nursing"
+      ]
+    },
+    {
+      "id": "neurology-nurse",
+      "title": "Neurology Nurse",
+      "description": "Cares for patients with neurological conditions and supports neurological assessment, treatment, and recovery. Specialist roles generally require nursing registration and relevant clinical experience or additional training.",
+      "interests": [
+        "neurology",
+        "brain health",
+        "neuroscience",
+        "nursing",
+        "patient recovery"
+      ],
+      "technical_skills": [
+        "Neurological Observation",
+        "Patient Assessment",
+        "Vital Signs Monitoring",
+        "Clinical Documentation",
+        "Medication Safety",
+        "Stroke Awareness"
+      ],
+      "soft_skills": [
+        "Observation",
+        "Empathy",
+        "Communication",
+        "Patience",
+        "Teamwork"
+      ],
+      "tools": [
+        "Neurological Observation Charts",
+        "Electronic Health Records",
+        "Patient Monitoring Equipment"
+      ],
+      "beginner_projects": [
+        "Create a Neurological Observation Study Sheet",
+        "Prepare a Stroke Awareness Patient Guide",
+        "Write a Neurology Nursing Case Study"
+      ],
+      "stream": "Nursing",
+      "related_streams": [
+        "Nursing"
+      ]
+    },
+    {
+      "id": "critical-care-nurse",
+      "title": "Critical Care Nurse",
+      "description": "Provides close monitoring and complex care for seriously ill patients in intensive care and other high-dependency settings. Requires an appropriate nursing qualification, registration, and usually relevant clinical experience and specialist training.",
+      "interests": [
+        "intensive care",
+        "critical care",
+        "emergency medicine",
+        "nursing",
+        "patient monitoring"
+      ],
+      "technical_skills": [
+        "Advanced Patient Monitoring",
+        "Clinical Assessment",
+        "Infection Prevention",
+        "Medication Safety",
+        "Emergency Response",
+        "Clinical Documentation"
+      ],
+      "soft_skills": [
+        "Composure under pressure",
+        "Teamwork",
+        "Communication",
+        "Attention to detail",
+        "Resilience"
+      ],
+      "tools": [
+        "Multiparameter Patient Monitor",
+        "Ventilator (clinical setting)",
+        "Infusion Pump",
+        "Electronic Health Records"
+      ],
+      "beginner_projects": [
+        "Create an ICU Equipment Learning Guide",
+        "Prepare a Critical Care Case Study",
+        "Build a Patient Monitoring Observation Template"
+      ],
+      "stream": "Nursing",
+      "related_streams": [
+        "Nursing"
+      ]
+    },
+    {
+      "id": "pediatric-nurse",
+      "title": "Pediatric Nurse",
+      "description": "Provides nursing care to infants, children, and adolescents and supports their families. Specialist practice generally requires nursing registration and relevant pediatric clinical training or experience.",
+      "interests": [
+        "child health",
+        "pediatrics",
+        "nursing",
+        "family care",
+        "health education"
+      ],
+      "technical_skills": [
+        "Pediatric Assessment",
+        "Growth Monitoring",
+        "Vital Signs Monitoring",
+        "Medication Safety",
+        "Infection Prevention",
+        "Clinical Documentation"
+      ],
+      "soft_skills": [
+        "Empathy",
+        "Patience",
+        "Communication",
+        "Adaptability",
+        "Family support"
+      ],
+      "tools": [
+        "Pediatric Vital Signs Charts",
+        "Growth Charts",
+        "Electronic Health Records"
+      ],
+      "beginner_projects": [
+        "Create a Child Health Education Guide",
+        "Prepare a Pediatric Growth Monitoring Chart",
+        "Write a Pediatric Nursing Case Study"
+      ],
+      "stream": "Nursing",
+      "related_streams": [
+        "Nursing"
+      ]
+    },
+    {
+      "id": "mental-health-nurse",
+      "title": "Mental Health Nurse",
+      "description": "Supports people experiencing mental health conditions through assessment, therapeutic communication, care planning, and coordinated treatment. Role requirements vary by jurisdiction and may require specialist nursing education.",
+      "interests": [
+        "mental health",
+        "psychology",
+        "psychiatric care",
+        "nursing",
+        "wellbeing"
+      ],
+      "technical_skills": [
+        "Mental Health Assessment",
+        "Therapeutic Communication",
+        "Care Planning",
+        "Risk Awareness",
+        "Clinical Documentation",
+        "Patient Support"
+      ],
+      "soft_skills": [
+        "Empathy",
+        "Active listening",
+        "Non-judgment",
+        "Communication",
+        "Emotional resilience"
+      ],
+      "tools": [
+        "Clinical Assessment Forms",
+        "Electronic Health Records",
+        "Care Planning Systems"
+      ],
+      "beginner_projects": [
+        "Create a Mental Health Awareness Guide",
+        "Prepare a Therapeutic Communication Reflection",
+        "Write a Mental Health Nursing Case Study"
+      ],
+      "stream": "Nursing",
+      "related_streams": [
+        "Nursing"
+      ]
+    },
+    {
+      "id": "emergency-nurse",
+      "title": "Emergency Nurse",
+      "description": "Assesses and cares for patients with urgent injuries and illnesses in emergency departments. Usually requires nursing registration and relevant emergency-care training or clinical experience.",
+      "interests": [
+        "emergency medicine",
+        "urgent care",
+        "nursing",
+        "first aid",
+        "acute patient care"
+      ],
+      "technical_skills": [
+        "Triage Principles",
+        "Rapid Patient Assessment",
+        "Vital Signs Monitoring",
+        "First Aid",
+        "Basic Life Support",
+        "Clinical Documentation"
+      ],
+      "soft_skills": [
+        "Fast prioritization",
+        "Composure",
+        "Communication",
+        "Teamwork",
+        "Adaptability"
+      ],
+      "tools": [
+        "Triage Systems",
+        "Patient Monitoring Equipment",
+        "Emergency Response Equipment",
+        "Electronic Health Records"
+      ],
+      "beginner_projects": [
+        "Create an Emergency Triage Study Guide",
+        "Prepare a First Aid Education Resource",
+        "Write an Emergency Nursing Scenario Analysis"
+      ],
+      "stream": "Nursing",
+      "related_streams": [
+        "Nursing"
+      ]
+    },
+    {
+      "id": "clinical-research-coordinator",
+      "title": "Clinical Research Coordinator",
+      "description": "Helps organize clinical studies, maintain study documentation, coordinate visits, and support compliance with research protocols. Entry requirements vary; some roles accept life-science or healthcare backgrounds, while others require clinical experience.",
+      "interests": [
+        "medical research",
+        "clinical trials",
+        "healthcare",
+        "biology",
+        "evidence-based medicine"
+      ],
+      "technical_skills": [
+        "Research Documentation",
+        "Data Collection",
+        "Research Ethics",
+        "Protocol Awareness",
+        "Data Management",
+        "Attention to Regulatory Requirements"
+      ],
+      "soft_skills": [
+        "Organization",
+        "Communication",
+        "Accuracy",
+        "Teamwork",
+        "Critical thinking"
+      ],
+      "tools": [
+        "Clinical Trial Management Systems",
+        "Electronic Data Capture Systems",
+        "Spreadsheet Software"
+      ],
+      "beginner_projects": [
+        "Create a Mock Clinical Study Schedule",
+        "Prepare a Research Ethics Summary",
+        "Build a Sample Clinical Data Collection Form"
+      ],
+      "stream": "Medical & Life Sciences",
+      "related_streams": [
+        "Medical & Life Sciences"
+      ]
+    },
+    {
+      "id": "doctor-general-practitioner",
+      "title": "General Physician",
+      "description": "Assesses, diagnoses, and treats common health conditions. Requires a recognized medical degree, internship, and medical registration.",
+      "stream": "Medical & Life Sciences",
+      "related_streams": [
+        "Medical & Life Sciences"
+      ],
+      "interests": [
+        "patient care",
+        "human biology",
+        "diagnosis"
+      ],
+      "technical_skills": [
+        "Clinical assessment",
+        "Medical knowledge",
+        "Patient communication"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for General Physician",
+        "Complete a supervised or simulated General Physician case study",
+        "Create an introductory project demonstrating clinical assessment"
+      ]
+    },
+    {
+      "id": "surgeon",
+      "title": "Surgeon",
+      "description": "Performs operations to treat injuries and diseases. Requires a medical degree, specialist surgical training, and registration.",
+      "stream": "Medical & Life Sciences",
+      "related_streams": [
+        "Medical & Life Sciences"
+      ],
+      "interests": [
+        "surgery",
+        "anatomy",
+        "clinical medicine"
+      ],
+      "technical_skills": [
+        "Anatomy",
+        "Surgical principles",
+        "Clinical decision making"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Surgeon",
+        "Complete a supervised or simulated Surgeon case study",
+        "Create an introductory project demonstrating anatomy"
+      ]
+    },
+    {
+      "id": "medical-laboratory-scientist",
+      "title": "Medical Laboratory Scientist",
+      "description": "Analyzes blood, tissue, and other samples to support diagnosis. Requires an appropriate laboratory science qualification and local registration where applicable.",
+      "stream": "Medical & Life Sciences",
+      "related_streams": [
+        "Medical & Life Sciences"
+      ],
+      "interests": [
+        "biology",
+        "diagnostics",
+        "laboratory science"
+      ],
+      "technical_skills": [
+        "Specimen handling",
+        "Laboratory methods",
+        "Quality control"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Medical Laboratory Scientist",
+        "Complete a supervised or simulated Medical Laboratory Scientist case study",
+        "Create an introductory project demonstrating specimen handling"
+      ]
+    },
+    {
+      "id": "radiographer",
+      "title": "Diagnostic Radiographer",
+      "description": "Produces medical images using imaging equipment to help clinicians diagnose conditions. Requires an approved radiography qualification and relevant registration.",
+      "stream": "Medical & Life Sciences",
+      "related_streams": [
+        "Medical & Life Sciences"
+      ],
+      "interests": [
+        "medical imaging",
+        "anatomy",
+        "technology"
+      ],
+      "technical_skills": [
+        "Radiographic positioning",
+        "Patient safety",
+        "Imaging protocols"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Diagnostic Radiographer",
+        "Complete a supervised or simulated Diagnostic Radiographer case study",
+        "Create an introductory project demonstrating radiographic positioning"
+      ]
+    },
+    {
+      "id": "physiotherapist",
+      "title": "Physiotherapist",
+      "description": "Helps people improve movement and function after injury, illness, or disability. Requires an approved physiotherapy qualification and local registration.",
+      "stream": "Medical & Life Sciences",
+      "related_streams": [
+        "Medical & Life Sciences"
+      ],
+      "interests": [
+        "rehabilitation",
+        "movement",
+        "human anatomy"
+      ],
+      "technical_skills": [
+        "Physical assessment",
+        "Exercise prescription",
+        "Patient education"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Physiotherapist",
+        "Complete a supervised or simulated Physiotherapist case study",
+        "Create an introductory project demonstrating physical assessment"
+      ]
+    },
+    {
+      "id": "occupational-therapist",
+      "title": "Occupational Therapist",
+      "description": "Helps people participate in everyday activities through rehabilitation and adaptive strategies. Requires an approved occupational therapy qualification and registration where required.",
+      "stream": "Medical & Life Sciences",
+      "related_streams": [
+        "Medical & Life Sciences"
+      ],
+      "interests": [
+        "rehabilitation",
+        "accessibility",
+        "psychology"
+      ],
+      "technical_skills": [
+        "Functional assessment",
+        "Care planning",
+        "Adaptive techniques"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Occupational Therapist",
+        "Complete a supervised or simulated Occupational Therapist case study",
+        "Create an introductory project demonstrating functional assessment"
+      ]
+    },
+    {
+      "id": "dietitian",
+      "title": "Clinical Dietitian",
+      "description": "Plans evidence-based nutrition care for people with health conditions. Professional dietitian roles require an appropriate accredited qualification and may require registration.",
+      "stream": "Medical & Life Sciences",
+      "related_streams": [
+        "Medical & Life Sciences"
+      ],
+      "interests": [
+        "nutrition",
+        "health",
+        "food science"
+      ],
+      "technical_skills": [
+        "Nutrition assessment",
+        "Diet planning",
+        "Clinical communication"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Clinical Dietitian",
+        "Complete a supervised or simulated Clinical Dietitian case study",
+        "Create an introductory project demonstrating nutrition assessment"
+      ]
+    },
+    {
+      "id": "public-health-specialist",
+      "title": "Public Health Specialist",
+      "description": "Works to prevent disease and improve health across communities through research, programs, and policy. Requirements vary by role and may include postgraduate study.",
+      "stream": "Medical & Life Sciences",
+      "related_streams": [
+        "Medical & Life Sciences"
+      ],
+      "interests": [
+        "community health",
+        "epidemiology",
+        "prevention"
+      ],
+      "technical_skills": [
+        "Health promotion",
+        "Epidemiology",
+        "Program evaluation"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Public Health Specialist",
+        "Complete a supervised or simulated Public Health Specialist case study",
+        "Create an introductory project demonstrating health promotion"
+      ]
+    },
+    {
+      "id": "community-pharmacist",
+      "title": "Community Pharmacist",
+      "description": "Dispenses medicines, checks prescriptions, and advises patients on safe medicine use. Requires a recognized pharmacy qualification and pharmacist registration.",
+      "stream": "Pharmacy",
+      "related_streams": [
+        "Pharmacy"
+      ],
+      "interests": [
+        "medicines",
+        "patient counselling",
+        "chemistry"
+      ],
+      "technical_skills": [
+        "Pharmacology",
+        "Prescription checking",
+        "Medication safety"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Community Pharmacist",
+        "Complete a supervised or simulated Community Pharmacist case study",
+        "Create an introductory project demonstrating pharmacology"
+      ]
+    },
+    {
+      "id": "hospital-pharmacist",
+      "title": "Hospital Pharmacist",
+      "description": "Supports safe and effective medicine use in hospitals and works with clinical teams. Requires a pharmacy degree and pharmacist registration; clinical specialization may need further training.",
+      "stream": "Pharmacy",
+      "related_streams": [
+        "Pharmacy"
+      ],
+      "interests": [
+        "clinical medicine",
+        "medicines",
+        "patient safety"
+      ],
+      "technical_skills": [
+        "Clinical pharmacy",
+        "Drug interactions",
+        "Medication review"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Hospital Pharmacist",
+        "Complete a supervised or simulated Hospital Pharmacist case study",
+        "Create an introductory project demonstrating clinical pharmacy"
+      ]
+    },
+    {
+      "id": "pharmacovigilance-associate",
+      "title": "Pharmacovigilance Associate",
+      "description": "Processes and reviews reports of suspected medicine side effects to support drug safety monitoring. Life-science or pharmacy qualifications are commonly relevant.",
+      "stream": "Pharmacy",
+      "related_streams": [
+        "Pharmacy"
+      ],
+      "interests": [
+        "drug safety",
+        "medical research",
+        "documentation"
+      ],
+      "technical_skills": [
+        "Adverse event reporting",
+        "Medical terminology",
+        "Data accuracy"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Pharmacovigilance Associate",
+        "Complete a supervised or simulated Pharmacovigilance Associate case study",
+        "Create an introductory project demonstrating adverse event reporting"
+      ]
+    },
+    {
+      "id": "clinical-research-pharmacist",
+      "title": "Clinical Research Pharmacist",
+      "description": "Supports investigational medicine management and medication safety in clinical studies. Requires a pharmacy qualification and relevant research training or experience.",
+      "stream": "Pharmacy",
+      "related_streams": [
+        "Pharmacy"
+      ],
+      "interests": [
+        "clinical trials",
+        "pharmacology",
+        "research"
+      ],
+      "technical_skills": [
+        "Study medication handling",
+        "Protocol compliance",
+        "Documentation"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Clinical Research Pharmacist",
+        "Complete a supervised or simulated Clinical Research Pharmacist case study",
+        "Create an introductory project demonstrating study medication handling"
+      ]
+    },
+    {
+      "id": "regulatory-affairs-associate",
+      "title": "Regulatory Affairs Associate",
+      "description": "Prepares documentation to help medicines and healthcare products meet regulatory requirements. Pharmacy or life-science education is commonly relevant.",
+      "stream": "Pharmacy",
+      "related_streams": [
+        "Pharmacy"
+      ],
+      "interests": [
+        "regulations",
+        "medicines",
+        "quality"
+      ],
+      "technical_skills": [
+        "Regulatory documentation",
+        "Quality systems",
+        "Scientific writing"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Regulatory Affairs Associate",
+        "Complete a supervised or simulated Regulatory Affairs Associate case study",
+        "Create an introductory project demonstrating regulatory documentation"
+      ]
+    },
+    {
+      "id": "medical-science-liaison",
+      "title": "Medical Science Liaison",
+      "description": "Shares scientific and clinical information with healthcare professionals on behalf of a life-science organization. Usually requires advanced scientific or clinical qualifications and strong subject expertise.",
+      "stream": "Pharmacy",
+      "related_streams": [
+        "Pharmacy"
+      ],
+      "interests": [
+        "medical science",
+        "research",
+        "scientific communication"
+      ],
+      "technical_skills": [
+        "Evidence appraisal",
+        "Scientific communication",
+        "Therapeutic knowledge"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Medical Science Liaison",
+        "Complete a supervised or simulated Medical Science Liaison case study",
+        "Create an introductory project demonstrating evidence appraisal"
+      ]
+    },
+    {
+      "id": "operation-theatre-nurse",
+      "title": "Operation Theatre Nurse",
+      "description": "Supports surgical teams, prepares equipment, and maintains patient safety before, during, and after operations. Requires nursing qualification, registration, and relevant theatre training.",
+      "stream": "Nursing",
+      "related_streams": [
+        "Nursing"
+      ],
+      "interests": [
+        "surgery",
+        "patient safety",
+        "clinical care"
+      ],
+      "technical_skills": [
+        "Aseptic technique",
+        "Surgical instruments",
+        "Perioperative care"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Operation Theatre Nurse",
+        "Complete a supervised or simulated Operation Theatre Nurse case study",
+        "Create an introductory project demonstrating aseptic technique"
+      ]
+    },
+    {
+      "id": "oncology-nurse",
+      "title": "Oncology Nurse",
+      "description": "Cares for people receiving cancer treatment and supports symptom management and patient education. Requires nursing registration and oncology training or experience.",
+      "stream": "Nursing",
+      "related_streams": [
+        "Nursing"
+      ],
+      "interests": [
+        "cancer care",
+        "patient support",
+        "medical science"
+      ],
+      "technical_skills": [
+        "Symptom assessment",
+        "Patient education",
+        "Safe medication practice"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Oncology Nurse",
+        "Complete a supervised or simulated Oncology Nurse case study",
+        "Create an introductory project demonstrating symptom assessment"
+      ]
+    },
+    {
+      "id": "community-health-nurse",
+      "title": "Community Health Nurse",
+      "description": "Provides health education, preventive care, and nursing support in community settings. Requires a recognized nursing qualification and applicable registration.",
+      "stream": "Nursing",
+      "related_streams": [
+        "Nursing"
+      ],
+      "interests": [
+        "community service",
+        "prevention",
+        "public health"
+      ],
+      "technical_skills": [
+        "Health education",
+        "Community assessment",
+        "Care coordination"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Community Health Nurse",
+        "Complete a supervised or simulated Community Health Nurse case study",
+        "Create an introductory project demonstrating health education"
+      ]
+    },
+    {
+      "id": "geriatric-nurse",
+      "title": "Geriatric Nurse",
+      "description": "Supports older adults with acute and long-term health needs, promoting safety and quality of life. Requires nursing registration and relevant experience or training.",
+      "stream": "Nursing",
+      "related_streams": [
+        "Nursing"
+      ],
+      "interests": [
+        "elder care",
+        "patient care",
+        "health promotion"
+      ],
+      "technical_skills": [
+        "Older-adult assessment",
+        "Medication safety",
+        "Care planning"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Geriatric Nurse",
+        "Complete a supervised or simulated Geriatric Nurse case study",
+        "Create an introductory project demonstrating older-adult assessment"
+      ]
+    },
+    {
+      "id": "neonatal-nurse",
+      "title": "Neonatal Nurse",
+      "description": "Cares for newborn babies, including premature or medically fragile infants. Requires nursing registration and specialist neonatal training or experience.",
+      "stream": "Nursing",
+      "related_streams": [
+        "Nursing"
+      ],
+      "interests": [
+        "newborn care",
+        "child health",
+        "intensive care"
+      ],
+      "technical_skills": [
+        "Newborn assessment",
+        "Infection prevention",
+        "Family support"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Neonatal Nurse",
+        "Complete a supervised or simulated Neonatal Nurse case study",
+        "Create an introductory project demonstrating newborn assessment"
+      ]
+    },
+    {
+      "id": "nurse-educator",
+      "title": "Nurse Educator",
+      "description": "Teaches and supports nursing students or clinical staff. Usually requires nursing registration, substantial clinical experience, and often an advanced qualification.",
+      "stream": "Nursing",
+      "related_streams": [
+        "Nursing"
+      ],
+      "interests": [
+        "teaching",
+        "nursing",
+        "clinical education"
+      ],
+      "technical_skills": [
+        "Clinical instruction",
+        "Assessment",
+        "Curriculum planning"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Nurse Educator",
+        "Complete a supervised or simulated Nurse Educator case study",
+        "Create an introductory project demonstrating clinical instruction"
+      ]
+    },
+    {
+      "id": "clinical-psychologist",
+      "title": "Clinical Psychologist",
+      "description": "Assesses and treats mental and behavioural health conditions using psychological methods. The protected title and practice requirements depend on local law and usually require advanced accredited training and registration.",
+      "stream": "Psychology & Counselling",
+      "related_streams": [
+        "Psychology & Counselling"
+      ],
+      "interests": [
+        "mental health",
+        "behaviour",
+        "psychological assessment"
+      ],
+      "technical_skills": [
+        "Psychological assessment",
+        "Evidence-based therapy",
+        "Clinical ethics"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Clinical Psychologist",
+        "Complete a supervised or simulated Clinical Psychologist case study",
+        "Create an introductory project demonstrating psychological assessment"
+      ]
+    },
+    {
+      "id": "counselling-psychologist",
+      "title": "Counselling Psychologist",
+      "description": "Supports people facing emotional, relationship, and life challenges through psychological assessment and therapy. Requires appropriate postgraduate training and registration where applicable.",
+      "stream": "Psychology & Counselling",
+      "related_streams": [
+        "Psychology & Counselling"
+      ],
+      "interests": [
+        "counselling",
+        "wellbeing",
+        "human behaviour"
+      ],
+      "technical_skills": [
+        "Active listening",
+        "Counselling methods",
+        "Ethical practice"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Counselling Psychologist",
+        "Complete a supervised or simulated Counselling Psychologist case study",
+        "Create an introductory project demonstrating active listening"
+      ]
+    },
+    {
+      "id": "school-psychologist",
+      "title": "School Psychologist",
+      "description": "Supports students' learning, development, and wellbeing through assessment and school-based interventions. Requirements vary and often include specialist postgraduate study.",
+      "stream": "Psychology & Counselling",
+      "related_streams": [
+        "Psychology & Counselling"
+      ],
+      "interests": [
+        "child development",
+        "education",
+        "mental health"
+      ],
+      "technical_skills": [
+        "Developmental assessment",
+        "Consultation",
+        "Intervention planning"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for School Psychologist",
+        "Complete a supervised or simulated School Psychologist case study",
+        "Create an introductory project demonstrating developmental assessment"
+      ]
+    },
+    {
+      "id": "industrial-organizational-psychologist",
+      "title": "Industrial-Organizational Psychologist",
+      "description": "Applies psychology to workplace selection, performance, leadership, and employee wellbeing. Specialist roles often require postgraduate psychology education.",
+      "stream": "Psychology & Counselling",
+      "related_streams": [
+        "Psychology & Counselling"
+      ],
+      "interests": [
+        "workplace behaviour",
+        "research",
+        "people development"
+      ],
+      "technical_skills": [
+        "Research methods",
+        "Assessment",
+        "Organizational analysis"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Industrial-Organizational Psychologist",
+        "Complete a supervised or simulated Industrial-Organizational Psychologist case study",
+        "Create an introductory project demonstrating research methods"
+      ]
+    },
+    {
+      "id": "mental-health-counsellor",
+      "title": "Mental Health Counsellor",
+      "description": "Provides structured counselling and support for emotional and mental wellbeing. Qualification, supervision, and licensing requirements vary by jurisdiction.",
+      "stream": "Psychology & Counselling",
+      "related_streams": [
+        "Psychology & Counselling"
+      ],
+      "interests": [
+        "mental health",
+        "listening",
+        "wellbeing"
+      ],
+      "technical_skills": [
+        "Counselling skills",
+        "Risk awareness",
+        "Professional boundaries"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Mental Health Counsellor",
+        "Complete a supervised or simulated Mental Health Counsellor case study",
+        "Create an introductory project demonstrating counselling skills"
+      ]
+    },
+    {
+      "id": "rehabilitation-counsellor",
+      "title": "Rehabilitation Counsellor",
+      "description": "Helps people with disabilities or health conditions access support, work, and independent living. Relevant counselling or rehabilitation qualifications are commonly required.",
+      "stream": "Psychology & Counselling",
+      "related_streams": [
+        "Psychology & Counselling"
+      ],
+      "interests": [
+        "disability inclusion",
+        "rehabilitation",
+        "advocacy"
+      ],
+      "technical_skills": [
+        "Case management",
+        "Goal setting",
+        "Accessibility planning"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Rehabilitation Counsellor",
+        "Complete a supervised or simulated Rehabilitation Counsellor case study",
+        "Create an introductory project demonstrating case management"
+      ]
+    },
+    {
+      "id": "accountant",
+      "title": "Accountant",
+      "description": "Prepares and reviews financial records, reports, and statements. Professional certification may be required for regulated or senior accounting work.",
+      "stream": "Commerce & Accounting",
+      "related_streams": [
+        "Commerce & Accounting"
+      ],
+      "interests": [
+        "accounting",
+        "business",
+        "numbers"
+      ],
+      "technical_skills": [
+        "Financial accounting",
+        "Bookkeeping",
+        "Financial reporting"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Accountant",
+        "Complete a supervised or simulated Accountant case study",
+        "Create an introductory project demonstrating financial accounting"
+      ]
+    },
+    {
+      "id": "chartered-accountant",
+      "title": "Chartered Accountant",
+      "description": "Provides advanced accounting, audit, taxation, and financial advisory services. Requires completion of the relevant professional body's examinations and practical experience.",
+      "stream": "Commerce & Accounting",
+      "related_streams": [
+        "Commerce & Accounting"
+      ],
+      "interests": [
+        "audit",
+        "taxation",
+        "finance"
+      ],
+      "technical_skills": [
+        "Financial reporting",
+        "Audit",
+        "Tax compliance"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Chartered Accountant",
+        "Complete a supervised or simulated Chartered Accountant case study",
+        "Create an introductory project demonstrating financial reporting"
+      ]
+    },
+    {
+      "id": "auditor",
+      "title": "Auditor",
+      "description": "Examines financial records and controls to assess accuracy and compliance. Some audit roles require professional accounting qualifications.",
+      "stream": "Commerce & Accounting",
+      "related_streams": [
+        "Commerce & Accounting"
+      ],
+      "interests": [
+        "investigation",
+        "accounting",
+        "compliance"
+      ],
+      "technical_skills": [
+        "Audit procedures",
+        "Risk assessment",
+        "Internal controls"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Auditor",
+        "Complete a supervised or simulated Auditor case study",
+        "Create an introductory project demonstrating audit procedures"
+      ]
+    },
+    {
+      "id": "tax-consultant",
+      "title": "Tax Consultant",
+      "description": "Helps individuals or organizations understand tax obligations and prepare compliant tax filings. Credentials and authorization requirements vary by jurisdiction.",
+      "stream": "Commerce & Accounting",
+      "related_streams": [
+        "Commerce & Accounting"
+      ],
+      "interests": [
+        "taxation",
+        "law",
+        "finance"
+      ],
+      "technical_skills": [
+        "Tax research",
+        "Tax calculations",
+        "Client communication"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Tax Consultant",
+        "Complete a supervised or simulated Tax Consultant case study",
+        "Create an introductory project demonstrating tax research"
+      ]
+    },
+    {
+      "id": "management-accountant",
+      "title": "Management Accountant",
+      "description": "Uses budgets, cost analysis, and financial information to support business decisions. Professional certification may be preferred or required for some roles.",
+      "stream": "Commerce & Accounting",
+      "related_streams": [
+        "Commerce & Accounting"
+      ],
+      "interests": [
+        "business strategy",
+        "costing",
+        "finance"
+      ],
+      "technical_skills": [
+        "Budgeting",
+        "Cost accounting",
+        "Variance analysis"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Management Accountant",
+        "Complete a supervised or simulated Management Accountant case study",
+        "Create an introductory project demonstrating budgeting"
+      ]
+    },
+    {
+      "id": "bookkeeper",
+      "title": "Bookkeeper",
+      "description": "Maintains day-to-day financial records, reconciliations, and transaction entries for organizations. Requirements vary by employer and jurisdiction.",
+      "stream": "Commerce & Accounting",
+      "related_streams": [
+        "Commerce & Accounting"
+      ],
+      "interests": [
+        "records",
+        "accounting",
+        "small business"
+      ],
+      "technical_skills": [
+        "Bookkeeping",
+        "Reconciliation",
+        "Spreadsheet skills"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Bookkeeper",
+        "Complete a supervised or simulated Bookkeeper case study",
+        "Create an introductory project demonstrating bookkeeping"
+      ]
+    },
+    {
+      "id": "financial-analyst",
+      "title": "Financial Analyst",
+      "description": "Studies financial performance and market information to support investment or business decisions. Relevant finance education and analytical skills are commonly expected.",
+      "stream": "Finance & Banking",
+      "related_streams": [
+        "Finance & Banking"
+      ],
+      "interests": [
+        "markets",
+        "business",
+        "investment"
+      ],
+      "technical_skills": [
+        "Financial modelling",
+        "Valuation",
+        "Excel"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Financial Analyst",
+        "Complete a supervised or simulated Financial Analyst case study",
+        "Create an introductory project demonstrating financial modelling"
+      ]
+    },
+    {
+      "id": "investment-banker",
+      "title": "Investment Banking Analyst",
+      "description": "Supports companies and institutions with capital raising, mergers, and financial transactions. Usually requires strong finance skills and competitive relevant education.",
+      "stream": "Finance & Banking",
+      "related_streams": [
+        "Finance & Banking"
+      ],
+      "interests": [
+        "capital markets",
+        "corporate finance",
+        "deals"
+      ],
+      "technical_skills": [
+        "Financial modelling",
+        "Valuation",
+        "Presentation skills"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Investment Banking Analyst",
+        "Complete a supervised or simulated Investment Banking Analyst case study",
+        "Create an introductory project demonstrating financial modelling"
+      ]
+    },
+    {
+      "id": "financial-planner",
+      "title": "Financial Planner",
+      "description": "Helps clients plan savings, investments, retirement, and financial goals. Advice and licensing requirements depend on local financial regulation.",
+      "stream": "Finance & Banking",
+      "related_streams": [
+        "Finance & Banking"
+      ],
+      "interests": [
+        "personal finance",
+        "planning",
+        "investments"
+      ],
+      "technical_skills": [
+        "Financial planning",
+        "Risk profiling",
+        "Client communication"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Financial Planner",
+        "Complete a supervised or simulated Financial Planner case study",
+        "Create an introductory project demonstrating financial planning"
+      ]
+    },
+    {
+      "id": "risk-analyst",
+      "title": "Risk Analyst",
+      "description": "Identifies and measures financial or operational risks and helps organizations manage exposure. Quantitative, finance, or business education is commonly relevant.",
+      "stream": "Finance & Banking",
+      "related_streams": [
+        "Finance & Banking"
+      ],
+      "interests": [
+        "risk",
+        "statistics",
+        "banking"
+      ],
+      "technical_skills": [
+        "Risk modelling",
+        "Data analysis",
+        "Regulatory awareness"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Risk Analyst",
+        "Complete a supervised or simulated Risk Analyst case study",
+        "Create an introductory project demonstrating risk modelling"
+      ]
+    },
+    {
+      "id": "banking-relationship-manager",
+      "title": "Banking Relationship Manager",
+      "description": "Builds client relationships and helps customers access suitable banking products and services. Role-specific financial certifications may be required.",
+      "stream": "Finance & Banking",
+      "related_streams": [
+        "Finance & Banking"
+      ],
+      "interests": [
+        "banking",
+        "customer service",
+        "business"
+      ],
+      "technical_skills": [
+        "Product knowledge",
+        "Client relationship management",
+        "Compliance"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Banking Relationship Manager",
+        "Complete a supervised or simulated Banking Relationship Manager case study",
+        "Create an introductory project demonstrating product knowledge"
+      ]
+    },
+    {
+      "id": "insurance-underwriter",
+      "title": "Insurance Underwriter",
+      "description": "Evaluates applications and estimates risk to decide insurance terms and pricing. Training in finance, business, or insurance is useful.",
+      "stream": "Finance & Banking",
+      "related_streams": [
+        "Finance & Banking"
+      ],
+      "interests": [
+        "insurance",
+        "risk",
+        "analysis"
+      ],
+      "technical_skills": [
+        "Risk assessment",
+        "Policy analysis",
+        "Data interpretation"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Insurance Underwriter",
+        "Complete a supervised or simulated Insurance Underwriter case study",
+        "Create an introductory project demonstrating risk assessment"
+      ]
+    },
+    {
+      "id": "architect",
+      "title": "Architect",
+      "description": "Plans and designs buildings and coordinates with clients and construction professionals. Practising as an architect requires an accredited qualification and registration where mandated.",
+      "stream": "Architecture & Built Environment",
+      "related_streams": [
+        "Architecture & Built Environment"
+      ],
+      "interests": [
+        "building design",
+        "spaces",
+        "urban environments"
+      ],
+      "technical_skills": [
+        "Architectural design",
+        "Building codes",
+        "Technical drawing"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Architect",
+        "Complete a supervised or simulated Architect case study",
+        "Create an introductory project demonstrating architectural design"
+      ]
+    },
+    {
+      "id": "interior-designer",
+      "title": "Interior Designer",
+      "description": "Plans functional and attractive interior spaces for homes, workplaces, and public environments. Qualifications and professional requirements vary by location and project type.",
+      "stream": "Architecture & Built Environment",
+      "related_streams": [
+        "Architecture & Built Environment"
+      ],
+      "interests": [
+        "interior spaces",
+        "design",
+        "materials"
+      ],
+      "technical_skills": [
+        "Space planning",
+        "Material selection",
+        "CAD"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Interior Designer",
+        "Complete a supervised or simulated Interior Designer case study",
+        "Create an introductory project demonstrating space planning"
+      ]
+    },
+    {
+      "id": "landscape-architect",
+      "title": "Landscape Architect",
+      "description": "Designs outdoor environments such as parks, campuses, and public spaces. Professional practice may require an accredited degree and registration.",
+      "stream": "Architecture & Built Environment",
+      "related_streams": [
+        "Architecture & Built Environment"
+      ],
+      "interests": [
+        "landscape",
+        "ecology",
+        "public spaces"
+      ],
+      "technical_skills": [
+        "Site analysis",
+        "Landscape design",
+        "Planting design"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Landscape Architect",
+        "Complete a supervised or simulated Landscape Architect case study",
+        "Create an introductory project demonstrating site analysis"
+      ]
+    },
+    {
+      "id": "urban-planner",
+      "title": "Urban Planner",
+      "description": "Helps plan land use, transport, housing, and public spaces in towns and cities. Planning roles often require specialist education.",
+      "stream": "Architecture & Built Environment",
+      "related_streams": [
+        "Architecture & Built Environment"
+      ],
+      "interests": [
+        "cities",
+        "transport",
+        "community development"
+      ],
+      "technical_skills": [
+        "Spatial analysis",
+        "Planning policy",
+        "GIS"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Urban Planner",
+        "Complete a supervised or simulated Urban Planner case study",
+        "Create an introductory project demonstrating spatial analysis"
+      ]
+    },
+    {
+      "id": "architectural-technologist",
+      "title": "architectural-technologist",
+      "description": "Develops technical building information, construction details, and design documentation alongside architects and engineers. Relevant technical qualifications are commonly required.",
+      "stream": "Architecture & Built Environment",
+      "related_streams": [
+        "Architecture & Built Environment"
+      ],
+      "interests": [
+        "construction",
+        "technical design",
+        "buildings"
+      ],
+      "technical_skills": [
+        "Building technology",
+        "CAD/BIM",
+        "Construction detailing"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for architectural-technologist",
+        "Complete a supervised or simulated architectural-technologist case study",
+        "Create an introductory project demonstrating building technology"
+      ]
+    },
+    {
+      "id": "building-surveyor",
+      "title": "Building Surveyor",
+      "description": "Inspects buildings and advises on condition, compliance, safety, and maintenance. Local licensing or professional accreditation may apply.",
+      "stream": "Architecture & Built Environment",
+      "related_streams": [
+        "Architecture & Built Environment"
+      ],
+      "interests": [
+        "buildings",
+        "inspection",
+        "construction"
+      ],
+      "technical_skills": [
+        "Building inspection",
+        "Building regulations",
+        "Technical reporting"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Building Surveyor",
+        "Complete a supervised or simulated Building Surveyor case study",
+        "Create an introductory project demonstrating building inspection"
+      ]
+    },
+    {
+      "id": "civil-engineer",
+      "title": "Civil Engineer",
+      "description": "Designs and oversees infrastructure such as roads, bridges, water systems, and buildings. Engineering qualifications and professional licensing may be required for responsible practice.",
+      "stream": "Engineering",
+      "related_streams": [
+        "Engineering"
+      ],
+      "interests": [
+        "infrastructure",
+        "construction",
+        "mathematics"
+      ],
+      "technical_skills": [
+        "Structural analysis",
+        "Surveying",
+        "Project planning"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Civil Engineer",
+        "Complete a supervised or simulated Civil Engineer case study",
+        "Create an introductory project demonstrating structural analysis"
+      ]
+    },
+    {
+      "id": "mechanical-engineer",
+      "title": "Mechanical Engineer",
+      "description": "Designs and improves machines, mechanical systems, and manufacturing processes. Relevant engineering education is typically required.",
+      "stream": "Engineering",
+      "related_streams": [
+        "Engineering"
+      ],
+      "interests": [
+        "machines",
+        "manufacturing",
+        "physics"
+      ],
+      "technical_skills": [
+        "CAD",
+        "Thermodynamics",
+        "Mechanical design"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Mechanical Engineer",
+        "Complete a supervised or simulated Mechanical Engineer case study",
+        "Create an introductory project demonstrating cad"
+      ]
+    },
+    {
+      "id": "electrical-engineer",
+      "title": "Electrical Engineer",
+      "description": "Designs and maintains electrical systems, power equipment, and control systems. Relevant engineering qualifications and local authorization may be required.",
+      "stream": "Engineering",
+      "related_streams": [
+        "Engineering"
+      ],
+      "interests": [
+        "electricity",
+        "power",
+        "electronics"
+      ],
+      "technical_skills": [
+        "Circuit analysis",
+        "Electrical design",
+        "Safety standards"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Electrical Engineer",
+        "Complete a supervised or simulated Electrical Engineer case study",
+        "Create an introductory project demonstrating circuit analysis"
+      ]
+    },
+    {
+      "id": "chemical-engineer",
+      "title": "Chemical Engineer",
+      "description": "Develops processes that transform raw materials into useful products in industries such as chemicals, energy, and food. Requires relevant engineering education.",
+      "stream": "Engineering",
+      "related_streams": [
+        "Engineering"
+      ],
+      "interests": [
+        "chemistry",
+        "processes",
+        "manufacturing"
+      ],
+      "technical_skills": [
+        "Process engineering",
+        "Thermodynamics",
+        "Process safety"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Chemical Engineer",
+        "Complete a supervised or simulated Chemical Engineer case study",
+        "Create an introductory project demonstrating process engineering"
+      ]
+    },
+    {
+      "id": "biomedical-engineer",
+      "title": "Biomedical Engineer",
+      "description": "Applies engineering principles to medical devices, diagnostic equipment, and healthcare technology. Relevant engineering education is required.",
+      "stream": "Engineering",
+      "related_streams": [
+        "Engineering"
+      ],
+      "interests": [
+        "medical devices",
+        "biology",
+        "technology"
+      ],
+      "technical_skills": [
+        "Design engineering",
+        "Testing",
+        "Biomaterials"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Biomedical Engineer",
+        "Complete a supervised or simulated Biomedical Engineer case study",
+        "Create an introductory project demonstrating design engineering"
+      ]
+    },
+    {
+      "id": "environmental-engineer",
+      "title": "Environmental Engineer",
+      "description": "Develops solutions for pollution control, water treatment, waste management, and environmental protection. Requires relevant engineering education.",
+      "stream": "Engineering",
+      "related_streams": [
+        "Engineering"
+      ],
+      "interests": [
+        "sustainability",
+        "environment",
+        "problem solving"
+      ],
+      "technical_skills": [
+        "Environmental assessment",
+        "Water treatment",
+        "Engineering design"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Environmental Engineer",
+        "Complete a supervised or simulated Environmental Engineer case study",
+        "Create an introductory project demonstrating environmental assessment"
+      ]
+    },
+    {
+      "id": "aerospace-engineer",
+      "title": "Aerospace Engineer",
+      "description": "Designs and tests aircraft, spacecraft, and related systems. Requires specialized engineering education and strong mathematics and physics.",
+      "stream": "Engineering",
+      "related_streams": [
+        "Engineering"
+      ],
+      "interests": [
+        "aviation",
+        "space",
+        "physics"
+      ],
+      "technical_skills": [
+        "Aerodynamics",
+        "CAD",
+        "Systems engineering"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Aerospace Engineer",
+        "Complete a supervised or simulated Aerospace Engineer case study",
+        "Create an introductory project demonstrating aerodynamics"
+      ]
+    },
+    {
+      "id": "industrial-engineer",
+      "title": "Industrial Engineer",
+      "description": "Improves production systems, workflows, quality, and operational efficiency. Engineering or related quantitative education is commonly required.",
+      "stream": "Engineering",
+      "related_streams": [
+        "Engineering"
+      ],
+      "interests": [
+        "optimization",
+        "manufacturing",
+        "systems"
+      ],
+      "technical_skills": [
+        "Process improvement",
+        "Statistics",
+        "Operations research"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Industrial Engineer",
+        "Complete a supervised or simulated Industrial Engineer case study",
+        "Create an introductory project demonstrating process improvement"
+      ]
+    },
+    {
+      "id": "lawyer",
+      "title": "Lawyer",
+      "description": "Advises clients and represents them in legal matters. Practising law requires the relevant law degree, professional examinations, and admission or licensing in the jurisdiction.",
+      "stream": "Law & Public Policy",
+      "related_streams": [
+        "Law & Public Policy"
+      ],
+      "interests": [
+        "justice",
+        "law",
+        "argument"
+      ],
+      "technical_skills": [
+        "Legal research",
+        "Case analysis",
+        "Advocacy"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Lawyer",
+        "Complete a supervised or simulated Lawyer case study",
+        "Create an introductory project demonstrating legal research"
+      ]
+    },
+    {
+      "id": "corporate-lawyer",
+      "title": "Corporate Lawyer",
+      "description": "Advises organizations on contracts, governance, transactions, and regulatory obligations. Requires legal qualification and authorization to practise where applicable.",
+      "stream": "Law & Public Policy",
+      "related_streams": [
+        "Law & Public Policy"
+      ],
+      "interests": [
+        "business",
+        "contracts",
+        "regulation"
+      ],
+      "technical_skills": [
+        "Contract drafting",
+        "Due diligence",
+        "Corporate law"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Corporate Lawyer",
+        "Complete a supervised or simulated Corporate Lawyer case study",
+        "Create an introductory project demonstrating contract drafting"
+      ]
+    },
+    {
+      "id": "legal-analyst",
+      "title": "Legal Analyst",
+      "description": "Researches laws, regulations, and case materials and prepares summaries for legal teams. Requirements vary; legal education is often preferred.",
+      "stream": "Law & Public Policy",
+      "related_streams": [
+        "Law & Public Policy"
+      ],
+      "interests": [
+        "legal research",
+        "policy",
+        "writing"
+      ],
+      "technical_skills": [
+        "Legal research",
+        "Writing",
+        "Document analysis"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Legal Analyst",
+        "Complete a supervised or simulated Legal Analyst case study",
+        "Create an introductory project demonstrating legal research"
+      ]
+    },
+    {
+      "id": "paralegal",
+      "title": "Paralegal",
+      "description": "Supports lawyers with research, case preparation, document management, and client coordination. Training and permitted duties vary by jurisdiction.",
+      "stream": "Law & Public Policy",
+      "related_streams": [
+        "Law & Public Policy"
+      ],
+      "interests": [
+        "law",
+        "documentation",
+        "research"
+      ],
+      "technical_skills": [
+        "Legal documentation",
+        "Case management",
+        "Research"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Paralegal",
+        "Complete a supervised or simulated Paralegal case study",
+        "Create an introductory project demonstrating legal documentation"
+      ]
+    },
+    {
+      "id": "public-policy-analyst",
+      "title": "Public Policy Analyst",
+      "description": "Researches public issues and evaluates policy options and their likely effects. Relevant education in policy, economics, law, or social sciences is useful.",
+      "stream": "Law & Public Policy",
+      "related_streams": [
+        "Law & Public Policy"
+      ],
+      "interests": [
+        "government",
+        "social issues",
+        "research"
+      ],
+      "technical_skills": [
+        "Policy research",
+        "Statistics",
+        "Report writing"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Public Policy Analyst",
+        "Complete a supervised or simulated Public Policy Analyst case study",
+        "Create an introductory project demonstrating policy research"
+      ]
+    },
+    {
+      "id": "compliance-officer",
+      "title": "Compliance Officer",
+      "description": "Helps organizations follow laws, regulations, and internal policies. Relevant business, legal, or risk education is useful.",
+      "stream": "Law & Public Policy",
+      "related_streams": [
+        "Law & Public Policy"
+      ],
+      "interests": [
+        "regulation",
+        "ethics",
+        "governance"
+      ],
+      "technical_skills": [
+        "Compliance monitoring",
+        "Risk assessment",
+        "Documentation"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Compliance Officer",
+        "Complete a supervised or simulated Compliance Officer case study",
+        "Create an introductory project demonstrating compliance monitoring"
+      ]
+    },
+    {
+      "id": "journalist",
+      "title": "Journalist",
+      "description": "Researches, verifies, and reports news and stories across print, broadcast, or digital media. A relevant degree or strong reporting portfolio is useful.",
+      "stream": "Arts, Humanities & Media",
+      "related_streams": [
+        "Arts, Humanities & Media"
+      ],
+      "interests": [
+        "current affairs",
+        "writing",
+        "storytelling"
+      ],
+      "technical_skills": [
+        "Interviewing",
+        "Fact checking",
+        "News writing"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Journalist",
+        "Complete a supervised or simulated Journalist case study",
+        "Create an introductory project demonstrating interviewing"
+      ]
+    },
+    {
+      "id": "content-writer",
+      "title": "Content Writer",
+      "description": "Creates clear written content for websites, publications, campaigns, and organizations. A strong writing portfolio is often more important than a specific degree.",
+      "stream": "Arts, Humanities & Media",
+      "related_streams": [
+        "Arts, Humanities & Media"
+      ],
+      "interests": [
+        "writing",
+        "communication",
+        "research"
+      ],
+      "technical_skills": [
+        "Writing",
+        "Editing",
+        "Research"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Content Writer",
+        "Complete a supervised or simulated Content Writer case study",
+        "Create an introductory project demonstrating writing"
+      ]
+    },
+    {
+      "id": "historian",
+      "title": "Historian",
+      "description": "Studies and interprets the past using historical sources, archives, and research methods. Academic and research roles usually require advanced study.",
+      "stream": "Arts, Humanities & Media",
+      "related_streams": [
+        "Arts, Humanities & Media"
+      ],
+      "interests": [
+        "history",
+        "culture",
+        "research"
+      ],
+      "technical_skills": [
+        "Archival research",
+        "Historical analysis",
+        "Academic writing"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Historian",
+        "Complete a supervised or simulated Historian case study",
+        "Create an introductory project demonstrating archival research"
+      ]
+    },
+    {
+      "id": "language-translator",
+      "title": "Translator",
+      "description": "Converts written material between languages while preserving meaning, tone, and context. High language proficiency and subject expertise are essential.",
+      "stream": "Arts, Humanities & Media",
+      "related_streams": [
+        "Arts, Humanities & Media"
+      ],
+      "interests": [
+        "languages",
+        "communication",
+        "culture"
+      ],
+      "technical_skills": [
+        "Translation",
+        "Editing",
+        "Terminology research"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Translator",
+        "Complete a supervised or simulated Translator case study",
+        "Create an introductory project demonstrating translation"
+      ]
+    },
+    {
+      "id": "public-relations-specialist",
+      "title": "Public Relations Specialist",
+      "description": "Manages communication between organizations and their audiences, including media relations and reputation. Communication education and a portfolio are useful.",
+      "stream": "Arts, Humanities & Media",
+      "related_streams": [
+        "Arts, Humanities & Media"
+      ],
+      "interests": [
+        "media",
+        "communication",
+        "public affairs"
+      ],
+      "technical_skills": [
+        "Media writing",
+        "Communication planning",
+        "Relationship building"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Public Relations Specialist",
+        "Complete a supervised or simulated Public Relations Specialist case study",
+        "Create an introductory project demonstrating media writing"
+      ]
+    },
+    {
+      "id": "editor",
+      "title": "Editor",
+      "description": "Reviews and improves written material for accuracy, clarity, structure, and style. Strong subject knowledge and editing experience are valuable.",
+      "stream": "Arts, Humanities & Media",
+      "related_streams": [
+        "Arts, Humanities & Media"
+      ],
+      "interests": [
+        "books",
+        "writing",
+        "language"
+      ],
+      "technical_skills": [
+        "Copyediting",
+        "Proofreading",
+        "Style guides"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Editor",
+        "Complete a supervised or simulated Editor case study",
+        "Create an introductory project demonstrating copyediting"
+      ]
+    },
+    {
+      "id": "school-teacher",
+      "title": "School Teacher",
+      "description": "Plans lessons, teaches students, and assesses learning in schools. Teacher education, subject qualifications, and local certification are commonly required.",
+      "stream": "Education & Teaching",
+      "related_streams": [
+        "Education & Teaching"
+      ],
+      "interests": [
+        "teaching",
+        "children",
+        "subject learning"
+      ],
+      "technical_skills": [
+        "Lesson planning",
+        "Classroom management",
+        "Assessment"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for School Teacher",
+        "Complete a supervised or simulated School Teacher case study",
+        "Create an introductory project demonstrating lesson planning"
+      ]
+    },
+    {
+      "id": "special-education-teacher",
+      "title": "Special Education Teacher",
+      "description": "Adapts instruction and support for learners with disabilities or additional learning needs. Specialist teacher training and certification are generally required.",
+      "stream": "Education & Teaching",
+      "related_streams": [
+        "Education & Teaching"
+      ],
+      "interests": [
+        "inclusive education",
+        "child development",
+        "teaching"
+      ],
+      "technical_skills": [
+        "Individual learning plans",
+        "Inclusive teaching",
+        "Progress assessment"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Special Education Teacher",
+        "Complete a supervised or simulated Special Education Teacher case study",
+        "Create an introductory project demonstrating individual learning plans"
+      ]
+    },
+    {
+      "id": "university-lecturer",
+      "title": "University Lecturer",
+      "description": "Teaches higher-education courses and may conduct research. A postgraduate degree is commonly required, with a doctorate often expected for permanent academic roles.",
+      "stream": "Education & Teaching",
+      "related_streams": [
+        "Education & Teaching"
+      ],
+      "interests": [
+        "research",
+        "teaching",
+        "academic study"
+      ],
+      "technical_skills": [
+        "Subject expertise",
+        "Academic writing",
+        "Course design"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for University Lecturer",
+        "Complete a supervised or simulated University Lecturer case study",
+        "Create an introductory project demonstrating subject expertise"
+      ]
+    },
+    {
+      "id": "instructional-designer",
+      "title": "Instructional Designer",
+      "description": "Creates structured learning experiences, courses, and educational materials for digital or classroom delivery. Education, learning design, or relevant experience is useful.",
+      "stream": "Education & Teaching",
+      "related_streams": [
+        "Education & Teaching"
+      ],
+      "interests": [
+        "learning",
+        "technology",
+        "course design"
+      ],
+      "technical_skills": [
+        "Learning objectives",
+        "Instructional design",
+        "E-learning tools"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Instructional Designer",
+        "Complete a supervised or simulated Instructional Designer case study",
+        "Create an introductory project demonstrating learning objectives"
+      ]
+    },
+    {
+      "id": "education-counsellor",
+      "title": "Education Counsellor",
+      "description": "Guides learners on education choices, applications, and study pathways. Relevant counselling or education training is useful; requirements vary.",
+      "stream": "Education & Teaching",
+      "related_streams": [
+        "Education & Teaching"
+      ],
+      "interests": [
+        "student guidance",
+        "education",
+        "mentoring"
+      ],
+      "technical_skills": [
+        "Active listening",
+        "Education pathways",
+        "Communication"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Education Counsellor",
+        "Complete a supervised or simulated Education Counsellor case study",
+        "Create an introductory project demonstrating active listening"
+      ]
+    },
+    {
+      "id": "academic-researcher",
+      "title": "Academic Researcher",
+      "description": "Conducts systematic research and publishes findings in an academic discipline. Research positions commonly require postgraduate qualifications.",
+      "stream": "Education & Teaching",
+      "related_streams": [
+        "Education & Teaching"
+      ],
+      "interests": [
+        "research",
+        "discovery",
+        "academic writing"
+      ],
+      "technical_skills": [
+        "Research methods",
+        "Data analysis",
+        "Scientific writing"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Academic Researcher",
+        "Complete a supervised or simulated Academic Researcher case study",
+        "Create an introductory project demonstrating research methods"
+      ]
+    },
+    {
+      "id": "biotechnologist",
+      "title": "Biotechnologist",
+      "description": "Uses biological systems and laboratory methods in healthcare, agriculture, industry, or research. Relevant life-science education is required.",
+      "stream": "Science & Research",
+      "related_streams": [
+        "Science & Research"
+      ],
+      "interests": [
+        "genetics",
+        "biology",
+        "laboratory research"
+      ],
+      "technical_skills": [
+        "Molecular biology",
+        "Laboratory techniques",
+        "Data analysis"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Biotechnologist",
+        "Complete a supervised or simulated Biotechnologist case study",
+        "Create an introductory project demonstrating molecular biology"
+      ]
+    },
+    {
+      "id": "microbiologist",
+      "title": "Microbiologist",
+      "description": "Studies microorganisms and their roles in health, food, industry, and the environment. Laboratory roles usually require relevant science qualifications.",
+      "stream": "Science & Research",
+      "related_streams": [
+        "Science & Research"
+      ],
+      "interests": [
+        "microbiology",
+        "infection",
+        "laboratory science"
+      ],
+      "technical_skills": [
+        "Microbial culture",
+        "Microscopy",
+        "Laboratory safety"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Microbiologist",
+        "Complete a supervised or simulated Microbiologist case study",
+        "Create an introductory project demonstrating microbial culture"
+      ]
+    },
+    {
+      "id": "biochemist",
+      "title": "Biochemist",
+      "description": "Studies chemical processes in living organisms and applies findings in research, medicine, and biotechnology. Advanced roles often require postgraduate study.",
+      "stream": "Science & Research",
+      "related_streams": [
+        "Science & Research"
+      ],
+      "interests": [
+        "chemistry",
+        "biology",
+        "research"
+      ],
+      "technical_skills": [
+        "Biochemical analysis",
+        "Laboratory methods",
+        "Data interpretation"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Biochemist",
+        "Complete a supervised or simulated Biochemist case study",
+        "Create an introductory project demonstrating biochemical analysis"
+      ]
+    },
+    {
+      "id": "chemist",
+      "title": "Chemist",
+      "description": "Studies substances and chemical reactions and develops or tests materials and products. Relevant chemistry education is required for scientific roles.",
+      "stream": "Science & Research",
+      "related_streams": [
+        "Science & Research"
+      ],
+      "interests": [
+        "chemistry",
+        "materials",
+        "experimentation"
+      ],
+      "technical_skills": [
+        "Analytical chemistry",
+        "Laboratory safety",
+        "Instrumental analysis"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Chemist",
+        "Complete a supervised or simulated Chemist case study",
+        "Create an introductory project demonstrating analytical chemistry"
+      ]
+    },
+    {
+      "id": "physicist",
+      "title": "Physicist",
+      "description": "Investigates matter, energy, and physical systems in research or applied industries. Research roles commonly require postgraduate qualifications.",
+      "stream": "Science & Research",
+      "related_streams": [
+        "Science & Research"
+      ],
+      "interests": [
+        "physics",
+        "mathematics",
+        "research"
+      ],
+      "technical_skills": [
+        "Mathematical modelling",
+        "Experimental methods",
+        "Data analysis"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Physicist",
+        "Complete a supervised or simulated Physicist case study",
+        "Create an introductory project demonstrating mathematical modelling"
+      ]
+    },
+    {
+      "id": "environmental-scientist",
+      "title": "Environmental Scientist",
+      "description": "Studies environmental systems and assesses issues such as pollution, biodiversity, and climate impacts. Relevant science education is useful.",
+      "stream": "Science & Research",
+      "related_streams": [
+        "Science & Research"
+      ],
+      "interests": [
+        "ecology",
+        "climate",
+        "conservation"
+      ],
+      "technical_skills": [
+        "Environmental sampling",
+        "GIS",
+        "Impact assessment"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Environmental Scientist",
+        "Complete a supervised or simulated Environmental Scientist case study",
+        "Create an introductory project demonstrating environmental sampling"
+      ]
+    },
+    {
+      "id": "forensic-scientist",
+      "title": "Forensic Scientist",
+      "description": "Uses scientific methods to examine evidence for criminal and legal investigations. Relevant science education and specialist training are typically required.",
+      "stream": "Science & Research",
+      "related_streams": [
+        "Science & Research"
+      ],
+      "interests": [
+        "forensics",
+        "chemistry",
+        "investigation"
+      ],
+      "technical_skills": [
+        "Evidence handling",
+        "Laboratory analysis",
+        "Scientific reporting"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Forensic Scientist",
+        "Complete a supervised or simulated Forensic Scientist case study",
+        "Create an introductory project demonstrating evidence handling"
+      ]
+    },
+    {
+      "id": "agricultural-scientist",
+      "title": "Agricultural Scientist",
+      "description": "Researches crops, soils, and farming systems to improve productivity and sustainability. Relevant agricultural or biological science education is required.",
+      "stream": "Agriculture & Food Systems",
+      "related_streams": [
+        "Agriculture & Food Systems"
+      ],
+      "interests": [
+        "farming",
+        "plants",
+        "food security"
+      ],
+      "technical_skills": [
+        "Crop science",
+        "Soil analysis",
+        "Field research"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Agricultural Scientist",
+        "Complete a supervised or simulated Agricultural Scientist case study",
+        "Create an introductory project demonstrating crop science"
+      ]
+    },
+    {
+      "id": "agronomist",
+      "title": "Agronomist",
+      "description": "Advises on crop production, soil management, and sustainable farming practices. Relevant agronomy or agricultural science education is commonly required.",
+      "stream": "Agriculture & Food Systems",
+      "related_streams": [
+        "Agriculture & Food Systems"
+      ],
+      "interests": [
+        "crops",
+        "soil",
+        "farm productivity"
+      ],
+      "technical_skills": [
+        "Crop management",
+        "Soil science",
+        "Field assessment"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Agronomist",
+        "Complete a supervised or simulated Agronomist case study",
+        "Create an introductory project demonstrating crop management"
+      ]
+    },
+    {
+      "id": "veterinarian",
+      "title": "Veterinarian",
+      "description": "Diagnoses and treats animal health conditions. Requires an approved veterinary degree and professional registration.",
+      "stream": "Agriculture & Food Systems",
+      "related_streams": [
+        "Agriculture & Food Systems"
+      ],
+      "interests": [
+        "animal health",
+        "biology",
+        "animal welfare"
+      ],
+      "technical_skills": [
+        "Animal examination",
+        "Clinical diagnosis",
+        "Surgical principles"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Veterinarian",
+        "Complete a supervised or simulated Veterinarian case study",
+        "Create an introductory project demonstrating animal examination"
+      ]
+    },
+    {
+      "id": "food-technologist",
+      "title": "Food Technologist",
+      "description": "Develops and tests food products and processes to support safety, quality, and shelf life. Food science qualifications are commonly relevant.",
+      "stream": "Agriculture & Food Systems",
+      "related_streams": [
+        "Agriculture & Food Systems"
+      ],
+      "interests": [
+        "food science",
+        "nutrition",
+        "product development"
+      ],
+      "technical_skills": [
+        "Food safety",
+        "Quality testing",
+        "Product formulation"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Food Technologist",
+        "Complete a supervised or simulated Food Technologist case study",
+        "Create an introductory project demonstrating food safety"
+      ]
+    },
+    {
+      "id": "dairy-technologist",
+      "title": "Dairy Technologist",
+      "description": "Works on the processing, quality, and safety of milk and dairy products. Relevant dairy or food technology education is useful.",
+      "stream": "Agriculture & Food Systems",
+      "related_streams": [
+        "Agriculture & Food Systems"
+      ],
+      "interests": [
+        "dairy science",
+        "food production",
+        "quality"
+      ],
+      "technical_skills": [
+        "Dairy processing",
+        "Quality assurance",
+        "Food microbiology"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Dairy Technologist",
+        "Complete a supervised or simulated Dairy Technologist case study",
+        "Create an introductory project demonstrating dairy processing"
+      ]
+    },
+    {
+      "id": "agricultural-extension-officer",
+      "title": "Agricultural Extension Officer",
+      "description": "Shares agricultural knowledge and practical guidance with farmers and rural communities. Relevant agricultural education is commonly required.",
+      "stream": "Agriculture & Food Systems",
+      "related_streams": [
+        "Agriculture & Food Systems"
+      ],
+      "interests": [
+        "rural development",
+        "farming",
+        "community education"
+      ],
+      "technical_skills": [
+        "Farmer training",
+        "Crop advisory",
+        "Communication"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Agricultural Extension Officer",
+        "Complete a supervised or simulated Agricultural Extension Officer case study",
+        "Create an introductory project demonstrating farmer training"
+      ]
+    },
+    {
+      "id": "graphic-designer",
+      "title": "Graphic Designer",
+      "description": "Creates visual communication for brands, publications, and digital media. A strong portfolio and design skills are central to entry.",
+      "stream": "Design & Creative Arts",
+      "related_streams": [
+        "Design & Creative Arts"
+      ],
+      "interests": [
+        "visual communication",
+        "illustration",
+        "branding"
+      ],
+      "technical_skills": [
+        "Typography",
+        "Layout",
+        "Design software"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Graphic Designer",
+        "Complete a supervised or simulated Graphic Designer case study",
+        "Create an introductory project demonstrating typography"
+      ]
+    },
+    {
+      "id": "product-designer",
+      "title": "Product Designer",
+      "description": "Designs physical or digital products by combining user needs, usability, and business goals. Relevant design skills and a portfolio are important.",
+      "stream": "Design & Creative Arts",
+      "related_streams": [
+        "Design & Creative Arts"
+      ],
+      "interests": [
+        "product design",
+        "innovation",
+        "user needs"
+      ],
+      "technical_skills": [
+        "User research",
+        "Prototyping",
+        "Design systems"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Product Designer",
+        "Complete a supervised or simulated Product Designer case study",
+        "Create an introductory project demonstrating user research"
+      ]
+    },
+    {
+      "id": "animator",
+      "title": "Animator",
+      "description": "Creates moving images for films, games, advertising, and digital media. A portfolio demonstrating animation skills is essential.",
+      "stream": "Design & Creative Arts",
+      "related_streams": [
+        "Design & Creative Arts"
+      ],
+      "interests": [
+        "animation",
+        "storytelling",
+        "visual arts"
+      ],
+      "technical_skills": [
+        "Animation principles",
+        "Storyboarding",
+        "3D or 2D tools"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Animator",
+        "Complete a supervised or simulated Animator case study",
+        "Create an introductory project demonstrating animation principles"
+      ]
+    },
+    {
+      "id": "fashion-designer",
+      "title": "Fashion Designer",
+      "description": "Develops clothing and accessory concepts and takes them through design and production. Design education and a portfolio are useful.",
+      "stream": "Design & Creative Arts",
+      "related_streams": [
+        "Design & Creative Arts"
+      ],
+      "interests": [
+        "fashion",
+        "textiles",
+        "creative design"
+      ],
+      "technical_skills": [
+        "Garment construction",
+        "Textile knowledge",
+        "Fashion illustration"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Fashion Designer",
+        "Complete a supervised or simulated Fashion Designer case study",
+        "Create an introductory project demonstrating garment construction"
+      ]
+    },
+    {
+      "id": "photographer",
+      "title": "Photographer",
+      "description": "Creates photographs for editorial, commercial, events, or artistic use. Portfolio quality, technical ability, and client skills matter.",
+      "stream": "Design & Creative Arts",
+      "related_streams": [
+        "Design & Creative Arts"
+      ],
+      "interests": [
+        "photography",
+        "visual storytelling",
+        "art"
+      ],
+      "technical_skills": [
+        "Composition",
+        "Lighting",
+        "Photo editing"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Photographer",
+        "Complete a supervised or simulated Photographer case study",
+        "Create an introductory project demonstrating composition"
+      ]
+    },
+    {
+      "id": "video-editor",
+      "title": "Video Editor",
+      "description": "Edits video and audio into clear, engaging content for media, education, and marketing. Demonstrable editing skills and a portfolio are important.",
+      "stream": "Design & Creative Arts",
+      "related_streams": [
+        "Design & Creative Arts"
+      ],
+      "interests": [
+        "film",
+        "storytelling",
+        "digital media"
+      ],
+      "technical_skills": [
+        "Video editing",
+        "Audio editing",
+        "Visual storytelling"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Video Editor",
+        "Complete a supervised or simulated Video Editor case study",
+        "Create an introductory project demonstrating video editing"
+      ]
+    },
+    {
+      "id": "hotel-manager",
+      "title": "Hotel Manager",
+      "description": "Oversees hotel operations, guest experience, staffing, and service quality. Hospitality education and operational experience are commonly valued.",
+      "stream": "Hospitality & Tourism",
+      "related_streams": [
+        "Hospitality & Tourism"
+      ],
+      "interests": [
+        "hospitality",
+        "service",
+        "management"
+      ],
+      "technical_skills": [
+        "Operations management",
+        "Guest relations",
+        "Staff coordination"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Hotel Manager",
+        "Complete a supervised or simulated Hotel Manager case study",
+        "Create an introductory project demonstrating operations management"
+      ]
+    },
+    {
+      "id": "event-manager",
+      "title": "Event Manager",
+      "description": "Plans and coordinates conferences, celebrations, exhibitions, and other events. Practical experience and project management skills are valuable.",
+      "stream": "Hospitality & Tourism",
+      "related_streams": [
+        "Hospitality & Tourism"
+      ],
+      "interests": [
+        "events",
+        "planning",
+        "people"
+      ],
+      "technical_skills": [
+        "Event planning",
+        "Budgeting",
+        "Vendor coordination"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Event Manager",
+        "Complete a supervised or simulated Event Manager case study",
+        "Create an introductory project demonstrating event planning"
+      ]
+    },
+    {
+      "id": "travel-consultant",
+      "title": "Travel Consultant",
+      "description": "Helps customers plan travel itineraries and book suitable travel services. Destination knowledge and customer service skills are important.",
+      "stream": "Hospitality & Tourism",
+      "related_streams": [
+        "Hospitality & Tourism"
+      ],
+      "interests": [
+        "travel",
+        "cultures",
+        "customer service"
+      ],
+      "technical_skills": [
+        "Itinerary planning",
+        "Booking systems",
+        "Communication"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Travel Consultant",
+        "Complete a supervised or simulated Travel Consultant case study",
+        "Create an introductory project demonstrating itinerary planning"
+      ]
+    },
+    {
+      "id": "chef",
+      "title": "Chef",
+      "description": "Plans menus and prepares food while managing kitchen operations and food safety. Culinary training and practical kitchen experience are commonly required.",
+      "stream": "Hospitality & Tourism",
+      "related_streams": [
+        "Hospitality & Tourism"
+      ],
+      "interests": [
+        "cooking",
+        "food",
+        "hospitality"
+      ],
+      "technical_skills": [
+        "Food preparation",
+        "Menu planning",
+        "Food safety"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Chef",
+        "Complete a supervised or simulated Chef case study",
+        "Create an introductory project demonstrating food preparation"
+      ]
+    },
+    {
+      "id": "airline-cabin-crew",
+      "title": "Airline Cabin Crew",
+      "description": "Supports passenger safety and service during flights. Airlines set their own education, medical, language, and training requirements.",
+      "stream": "Hospitality & Tourism",
+      "related_streams": [
+        "Hospitality & Tourism"
+      ],
+      "interests": [
+        "travel",
+        "customer service",
+        "aviation"
+      ],
+      "technical_skills": [
+        "Safety procedures",
+        "Customer service",
+        "Teamwork"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Airline Cabin Crew",
+        "Complete a supervised or simulated Airline Cabin Crew case study",
+        "Create an introductory project demonstrating safety procedures"
+      ]
+    },
+    {
+      "id": "business-analyst",
+      "title": "Business Analyst",
+      "description": "Studies business processes and requirements to help organizations improve systems and decisions. Business, technology, or analytical education is useful.",
+      "stream": "Business & Management",
+      "related_streams": [
+        "Business & Management"
+      ],
+      "interests": [
+        "business improvement",
+        "problem solving",
+        "systems"
+      ],
+      "technical_skills": [
+        "Requirements analysis",
+        "Process mapping",
+        "Stakeholder communication"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Business Analyst",
+        "Complete a supervised or simulated Business Analyst case study",
+        "Create an introductory project demonstrating requirements analysis"
+      ]
+    },
+    {
+      "id": "human-resources-specialist",
+      "title": "Human Resources Specialist",
+      "description": "Supports recruitment, employee relations, HR operations, and workplace policies. HR or business education is useful.",
+      "stream": "Business & Management",
+      "related_streams": [
+        "Business & Management"
+      ],
+      "interests": [
+        "people",
+        "workplace",
+        "organizational development"
+      ],
+      "technical_skills": [
+        "Recruitment",
+        "HR administration",
+        "Employment policy"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Human Resources Specialist",
+        "Complete a supervised or simulated Human Resources Specialist case study",
+        "Create an introductory project demonstrating recruitment"
+      ]
+    },
+    {
+      "id": "marketing-manager",
+      "title": "Marketing Manager",
+      "description": "Plans campaigns and positioning to connect products or services with customers. Marketing education and practical campaign experience are valuable.",
+      "stream": "Business & Management",
+      "related_streams": [
+        "Business & Management"
+      ],
+      "interests": [
+        "marketing",
+        "consumer behaviour",
+        "creativity"
+      ],
+      "technical_skills": [
+        "Market research",
+        "Campaign planning",
+        "Analytics"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Marketing Manager",
+        "Complete a supervised or simulated Marketing Manager case study",
+        "Create an introductory project demonstrating market research"
+      ]
+    },
+    {
+      "id": "supply-chain-analyst",
+      "title": "Supply Chain Analyst",
+      "description": "Analyzes purchasing, inventory, and logistics data to improve product movement and operational efficiency. Business, logistics, or quantitative education is useful.",
+      "stream": "Business & Management",
+      "related_streams": [
+        "Business & Management"
+      ],
+      "interests": [
+        "logistics",
+        "operations",
+        "data"
+      ],
+      "technical_skills": [
+        "Inventory analysis",
+        "Forecasting",
+        "Process improvement"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Supply Chain Analyst",
+        "Complete a supervised or simulated Supply Chain Analyst case study",
+        "Create an introductory project demonstrating inventory analysis"
+      ]
+    },
+    {
+      "id": "entrepreneur",
+      "title": "Entrepreneur",
+      "description": "Builds and runs a business by identifying customer needs and developing products or services. No single degree is required, but domain knowledge and execution skills matter.",
+      "stream": "Business & Management",
+      "related_streams": [
+        "Business & Management"
+      ],
+      "interests": [
+        "business creation",
+        "innovation",
+        "leadership"
+      ],
+      "technical_skills": [
+        "Business planning",
+        "Customer discovery",
+        "Financial basics"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Entrepreneur",
+        "Complete a supervised or simulated Entrepreneur case study",
+        "Create an introductory project demonstrating business planning"
+      ]
+    },
+    {
+      "id": "project-manager",
+      "title": "Project Manager",
+      "description": "Plans and coordinates projects, resources, schedules, and stakeholders. Experience and professional certifications may be expected for some roles.",
+      "stream": "Business & Management",
+      "related_streams": [
+        "Business & Management"
+      ],
+      "interests": [
+        "leadership",
+        "planning",
+        "delivery"
+      ],
+      "technical_skills": [
+        "Project planning",
+        "Risk management",
+        "Stakeholder communication"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "tools": [
+        "Relevant professional tools and software",
+        "Documentation and reporting tools"
+      ],
+      "beginner_projects": [
+        "Prepare a beginner learning portfolio for Project Manager",
+        "Complete a supervised or simulated Project Manager case study",
+        "Create an introductory project demonstrating project planning"
       ]
     }
   ]

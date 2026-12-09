@@ -1,3 +1,4 @@
+
 import json
 from types import SimpleNamespace
 
@@ -12,11 +13,25 @@ from app.services.career_service import (
 )
 
 
-def test_career_catalog_contains_eight_careers():
-    catalog = load_career_catalog()
+def make_fake_choice(content, finish_reason="stop"):
+    """Create a mock Groq response choice matching the current API."""
+    return SimpleNamespace(
+        message=SimpleNamespace(content=content),
+        finish_reason=finish_reason,
+    )
 
-    assert len(catalog["careers"]) == 8
-    assert all(career.get("id") for career in catalog["careers"])
+
+def test_career_catalog_contains_valid_careers():
+    catalog = load_career_catalog()
+    careers = catalog["careers"]
+
+    assert len(careers) > 0
+    assert all(career.get("id") for career in careers)
+
+    career_ids = [career["id"] for career in careers]
+    assert len(career_ids) == len(set(career_ids))
+
+    assert all(career.get("title") for career in careers)
 
 
 def test_valid_career_recommendation_is_accepted():
@@ -94,17 +109,11 @@ def test_discover_careers_retries_invalid_ai_response(monkeypatch):
 
     responses = [
         SimpleNamespace(
-            choices=[
-                SimpleNamespace(
-                    message=SimpleNamespace(content="Invalid JSON response")
-                )
-            ]
+            choices=[make_fake_choice("Invalid JSON response")]
         ),
         SimpleNamespace(
             choices=[
-                SimpleNamespace(
-                    message=SimpleNamespace(content=json.dumps(valid_response))
-                )
+                make_fake_choice(json.dumps(valid_response))
             ]
         ),
     ]
@@ -114,7 +123,11 @@ def test_discover_careers_retries_invalid_ai_response(monkeypatch):
             assert kwargs["response_format"] == {"type": "json_object"}
             return responses.pop(0)
 
-    fake_client = SimpleNamespace(chat=SimpleNamespace(completions=FakeCompletions()))
+    fake_client = SimpleNamespace(
+        chat=SimpleNamespace(
+            completions=FakeCompletions()
+        )
+    )
 
     monkeypatch.setattr(
         career_service,
@@ -153,15 +166,13 @@ def test_discover_careers_fails_after_retry_if_response_stays_invalid(
         def create(self, **kwargs):
             return SimpleNamespace(
                 choices=[
-                    SimpleNamespace(
-                        message=SimpleNamespace(content="Invalid JSON response")
-                    )
+                    make_fake_choice("Invalid JSON response")
                 ]
             )
 
     fake_client = SimpleNamespace(
         chat=SimpleNamespace(
-            completions=SimpleNamespace(create=FakeCompletions().create)
+            completions=FakeCompletions()
         )
     )
 
@@ -185,7 +196,7 @@ def test_discover_careers_fails_after_retry_if_response_stays_invalid(
 
     with pytest.raises(
         CareerServiceError,
-        match="could not generate a valid career recommendation",
+        match="could not create valid career recommendations",
     ):
         discover_careers(
             interests=["Technology"],
