@@ -296,6 +296,7 @@ class ChatMessage(Base):
         nullable=False,
     )
 
+
 class Course(Base):
     """Store an AI-generated learning course."""
 
@@ -442,6 +443,54 @@ class CareerRoadmapProgress(Base):
         onupdate=func.now(),
         nullable=False,
     )
+
+
+class CareerRoadmap(Base):
+    """Store generated career roadmaps separately for each user."""
+
+    __tablename__ = "career_roadmaps"
+    __table_args__ = (
+        UniqueConstraint(
+            "user_id",
+            "career_query_key",
+            "country_key",
+            name="uq_career_roadmaps_user_query_country",
+        ),
+    )
+
+    id: Mapped[uuid.UUID] = mapped_column(
+        Uuid(as_uuid=True),
+        primary_key=True,
+        default=uuid.uuid4,
+    )
+    user_id: Mapped[uuid.UUID] = mapped_column(
+        Uuid(as_uuid=True),
+        ForeignKey("users.id", ondelete="CASCADE"),
+        nullable=False,
+    )
+    career_query: Mapped[str] = mapped_column(
+        String(150),
+        nullable=False,
+    )
+    career_query_key: Mapped[str] = mapped_column(
+        String(150),
+        nullable=False,
+    )
+    country_key: Mapped[str] = mapped_column(
+        String(100),
+        default="",
+        nullable=False,
+    )
+    result_json: Mapped[dict] = mapped_column(
+        JSON,
+        nullable=False,
+    )
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True),
+        server_default=func.now(),
+        nullable=False,
+    )
+
 
 class ApiRateLimit(Base):
     """Track API usage per user and endpoint within a time window."""

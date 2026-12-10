@@ -8,13 +8,13 @@
 ## Current status
 
 - **Date last updated:** 2026-12-10
-- **Current phase:** Phase 11 — Polish, demo, and final verification
-- **Deployment:** Frontend live on Vercel; backend live on Render.
-- **Last completed:** Dual-theme UI work, deployment, and interview question-generation optimisation.
-- **Latest verification:** 26 interview service tests passed; 84 backend tests passed; frontend production build passed.
-- **Current change:** New interview rounds use five questions. Existing saved interviews with 3–8 questions remain supported.
-- **Next step:** Review the interview optimisation changes and update this progress file before committing.
-- **Blocked by:** Interview optimisation changes are not yet committed or deployed.
+- **Current phase:** Optimization — reduce unnecessary Groq API calls
+- **Deployment:** Previously committed version live on Vercel and Render; current caching changes are local only.
+- **Last thing finished:** Career Discovery caching and Career Roadmap caching implemented and tested locally. Roadmap cache migration applied successfully to Neon.
+- **Latest verification:** 93 backend tests passed; Ruff lint and formatting checks passed for changed files.
+- **Next step:** Final Git review, then commit and deploy after approval.
+- **Blocked by:** Commit and deployment approval pending.
+
 
 ---
 
@@ -143,3 +143,17 @@ Tick a box only when the step **works** and is **committed**.
 - Tests: 26 interview service tests passed; 84 backend tests passed; frontend production build passed.
 - Not done: Changes are not yet committed or deployed. Existing deployment remains live with the previously committed code.
 - Next: Review the final code diff, run lint checks, then commit only the intended files after verification.
+
+### Career caching optimization — 2026-12-10
+- Goal: Reduce unnecessary Groq API calls by caching repeated career requests.
+- Done:
+  - Added per-user Career Discovery caching.
+  - Added a dedicated Career Roadmap cache table.
+  - Applied the roadmap cache migration to Neon.
+  - Added five roadmap cache tests.
+  - Verified 93 backend tests pass.
+  - Ruff lint and formatting checks pass for both changed files.
+- Not done:
+  - Changes not committed or pushed.
+  - Application changes not deployed.
+- Next: Review Git diff and obtain approval before deployment.
