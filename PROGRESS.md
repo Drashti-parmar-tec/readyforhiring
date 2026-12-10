@@ -7,11 +7,14 @@
 
 ## Current status
 
-- **Date last updated:** 2026-12-09
-- **Current phase:** UI polish / Phase 11 — Polish and demo
-- **Last thing finished:** Updated `frontend/src/App.css` with separate dark and light colour palettes. Dashboard and Career Discovery were visually checked in both themes. `npm run build` completed successfully.
-- **Next step:** Smoke-test the remaining pages in both themes, then run the required lint check and commit the verified changes.
-- **Blocked by:** Changes have not yet been confirmed as committed to GitHub.
+- **Date last updated:** 2026-12-10
+- **Current phase:** Phase 11 — Polish, demo, and final verification
+- **Deployment:** Frontend live on Vercel; backend live on Render.
+- **Last completed:** Dual-theme UI work, deployment, and interview question-generation optimisation.
+- **Latest verification:** 26 interview service tests passed; 84 backend tests passed; frontend production build passed.
+- **Current change:** New interview rounds use five questions. Existing saved interviews with 3–8 questions remain supported.
+- **Next step:** Review the interview optimisation changes and update this progress file before committing.
+- **Blocked by:** Interview optimisation changes are not yet committed or deployed.
 
 ---
 
@@ -127,8 +130,16 @@ Tick a box only when the step **works** and is **committed**.
 
 ## Session log
 
+
 ### Session — 2026-12-09
 - Goal: Apply and test the ReadyForHiring dark and light visual themes.
 - Done: Updated `frontend/src/App.css`; verified dashboard and Career Discovery screenshots in dark and light themes; `npm run build` passed (995 ms).
 - Not done: Remaining pages have not been individually screenshot-verified in both themes; Git commit not yet confirmed.
 - Next: Smoke-test remaining pages in both themes, run `uv run ruff check --fix` from `backend` before committing, then commit the frontend styling and progress update.
+
+### Session — 2026-12-10
+- Goal: Optimise interview question generation and verify the application.
+- Done: New interview rounds now use a fixed five questions. Existing saved interviews with 3–8 questions remain supported.
+- Tests: 26 interview service tests passed; 84 backend tests passed; frontend production build passed.
+- Not done: Changes are not yet committed or deployed. Existing deployment remains live with the previously committed code.
+- Next: Review the final code diff, run lint checks, then commit only the intended files after verification.

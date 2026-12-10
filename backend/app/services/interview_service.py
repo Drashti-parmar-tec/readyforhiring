@@ -1,14 +1,10 @@
-import json
 from collections.abc import Callable
 
 from groq import BadRequestError
 from pydantic import ValidationError
 
 from app.config import get_settings
-from app.prompts.interviewer import (
-    build_interviewer_prompts,
-    build_round_plan_prompt,
-)
+from app.prompts.interviewer import build_interviewer_prompts
 from app.schemas import InterviewQuestionResponse
 from app.services.groq_client import (
     call_with_rate_limit_retry,
@@ -16,6 +12,10 @@ from app.services.groq_client import (
 )
 
 MAX_OUTPUT_RETRIES = 1
+# A fixed question count avoids spending an extra Groq request planning each round.
+QUESTIONS_PER_ROUND = 5
+# New rounds use five questions, while existing saved rounds may still have
+# the 3–8 question counts supported by the previous interview flow.
 MIN_ROUND_QUESTIONS = 3
 MAX_ROUND_QUESTIONS = 8
 
@@ -80,49 +80,30 @@ def _request_and_validate_json[T](
     ) from last_error
 
 
-def _validate_round_question_count(response_text: str) -> int:
-    """Validate the AI's question count for one round."""
-
-    result = json.loads(response_text)
-
-    if not isinstance(result, dict):
-        raise TypeError("AI returned an invalid round plan.")
-
-    total_questions = result.get("total_questions")
-
-    # bool is a subclass of int in Python, so reject it explicitly.
-    if isinstance(total_questions, bool) or not isinstance(total_questions, int):
-        raise TypeError("AI returned a non-integer question count.")
-
-    if not MIN_ROUND_QUESTIONS <= total_questions <= MAX_ROUND_QUESTIONS:
-        raise ValueError("AI returned a question count outside the allowed range.")
-
-    return total_questions
-
-
 def generate_round_question_count(
     resume_text: str,
     round_number: int,
     previous_turns: list[dict[str, str]],
 ) -> int:
-    """Ask the AI to choose and validate the count for the current round."""
+    """
+    Return the fixed question count for a round without calling Groq.
 
-    try:
-        system_prompt, user_prompt = build_round_plan_prompt(
-            resume_text=resume_text,
-            round_number=round_number,
-            previous_turns=previous_turns,
-        )
-        return _request_and_validate_json(
-            system_prompt,
-            user_prompt,
-            _validate_round_question_count,
-        )
-    except (ValidationError, ValueError, TypeError) as exc:
-        raise InterviewServiceError(
-            "The AI could not create a valid question plan for this round. "
-            "Please try again."
-        ) from exc
+    Keep the existing arguments so current router/service callers remain
+    compatible. Resume and previous-turn content are used when generating
+    each actual interview question, not when choosing the fixed count.
+    """
+
+    if not resume_text.strip():
+        raise InterviewServiceError("Resume text cannot be empty.")
+
+    if (
+        isinstance(round_number, bool)
+        or not isinstance(round_number, int)
+        or round_number not in (1, 2, 3)
+    ):
+        raise InterviewServiceError("Round number must be 1, 2, or 3.")
+
+    return QUESTIONS_PER_ROUND
 
 
 def validate_interview_question(
